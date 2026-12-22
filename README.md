@@ -1,1 +1,22 @@
-# Canal-de-curiosidades
+# FUERA DE ESCALA
+
+*El mundo tiene más cosas de las que imaginás.*
+
+Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
+
+## Descargar videos
+
+| Video | Estado | Descarga |
+|---|---|---|
+| ¿Por qué truena? (primer piloto) | **Descartado**: no publicar | [Bajar (13 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/descartado_v1/por_que_truena_DESCARTADO.mp4) |
+
+## Qué hay acá
+
+| Carpeta | Contenido |
+|---|---|
+| `neo/` | NEO en 3D, su código y sus imágenes (diseño aprobado) |
+| `logo/` | Logo en SVG y PNG (diseño aprobado) |
+| `marca/fuente/` | Tipografía Montserrat ExtraBold y su licencia |
+| `videos/` | Una carpeta por video |
+
+Las reglas para producir están en [CLAUDE.md](CLAUDE.md).

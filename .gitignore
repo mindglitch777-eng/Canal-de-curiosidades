@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.wav
+*.tar
+*.blend1
+build/
+neo_cap/
+asr/
