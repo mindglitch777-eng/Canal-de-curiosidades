@@ -1,12 +1,13 @@
 # FUERA DE ESCALA: guía de trabajo
 
-Shorts de curiosidades, en español rioplatense, para todas las edades. Este repositorio es **público**: no subir datos personales, claves ni notas privadas.
+Shorts de curiosidades, en español rioplatense, para todas las edades. Este repositorio es **público**: no subir datos personales, claves ni notas privadas. La clave de Gemini va solo en la variable de entorno `GEMINI_API_KEY`.
 
 ## Criterio para los videos
 El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No tomarlo como modelo de estilo. Lo que se pidió a cambio:
 - Voz de hombre.
 - Un gancho que genere curiosidad desde el primer segundo.
 - Movimientos interesantes, con visuales atractivos y científicamente correctos.
+- Estilo menos realista: más dibujo animado, más lindo de ver y con más vida.
 - Nada de 3D complicado que lleve horas por video.
 - El fenómeno es el protagonista; NEO acompaña y no es totalmente principal.
 
@@ -20,7 +21,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
-- `videos/01_por_que_truena/v2/`: gancho nuevo, en revisión, con su código (`fuente/gancho2.py` y `fuente/voz_hombre.py`).
+- `videos/01_por_que_truena/v2/`: ganchos de prueba con su código. El vigente es `gancho_v3_dibujo.mp4`, en revisión (`fuente/dibujo.py` y `fuente/voz_gemini.py`); `gancho_v2.mp4` es el anterior, más realista.
 - `videos/01_por_que_truena/descartado_v1/fuente/`: código del piloto. El motor de dibujo (`gl.py`) y el sonido (`sonido.py`) se pueden reutilizar.
 
 ## Archivos pesados

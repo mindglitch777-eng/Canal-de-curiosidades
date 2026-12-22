@@ -8,7 +8,8 @@ Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
 
 | Video | Estado | Descarga |
 |---|---|---|
-| ¿Por qué truena? Gancho nuevo (7,5 s) | En revisión | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v2/gancho_v2.mp4) |
+| ¿Por qué truena? Gancho en dibujo animado (7,5 s) | En revisión | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v2/gancho_v3_dibujo.mp4) |
+| ¿Por qué truena? Gancho anterior, más realista (7,5 s) | Reemplazado por el de dibujo animado | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v2/gancho_v2.mp4) |
 | ¿Por qué truena? (primer piloto) | **Descartado**: no publicar | [Bajar (13 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/descartado_v1/por_que_truena_DESCARTADO.mp4) |
 
 ## Qué hay acá

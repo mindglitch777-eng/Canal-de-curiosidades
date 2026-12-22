@@ -6,7 +6,7 @@ import moderngl
 FPS, FIN = 30, 7.5
 CAE, CONGELA, GOTA, ENTRA, BUM = .07, .42, 4.62, 5.0, 6.30
 V1, V2 = .62, 3.25
-B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build")
+B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "build"); SUF = os.environ.get("SUF", "")
 
 
 def ss(a, b, x): t = max(0., min(1., (x - a) / (b - a))); return t * t * (3 - 2 * t)
@@ -25,13 +25,17 @@ def base(C, L):
 
 
 if sys.argv[1] == "voz":
-    import json, kokoro_es, wave
-    m = kokoro_es.Voz(); x = np.zeros(int(FIN * m.sr)); W = []
+    import json, wave
+    if len(sys.argv) > 2:            # voz ya grabada: archivo y los dos tramos "ini-fin"
+        w = wave.open(sys.argv[2]); g = np.frombuffer(w.readframes(-1), "<i2") / 32768.; TR = [[float(y) for y in x.split("-")] for x in sys.argv[3:5]]
+        class m: sr = w.getframerate(); decir = staticmethod(lambda s, v: g[int((TR[s[0] == "E"][0] - .04) * w.getframerate()):int((TR[s[0] == "E"][1] + .10) * w.getframerate())])
+    else: import kokoro_es; m = kokoro_es.Voz()
+    x = np.zeros(int(FIN * m.sr)); W = []
     for t, s, v in ((V1, "Nunca escuchaste un rayo.", .82), (V2, "Escuchaste otra cosa.", .80)):
-        a = m.decir(s, v); a = a / abs(a).max() * .9; i = int(t * m.sr); x[i:i + len(a)] += a; p = s.split(); l = np.cumsum([0] + [len(w) + 1 for w in p]) / sum(len(w) + 1 for w in p) * (len(a) / m.sr - .06)
+        a = m.decir(s, v); a = a / abs(a).max() * .9; a = a * np.minimum(1, np.arange(len(a)) / 200) * np.minimum(1, np.arange(len(a))[::-1] / 600); i = int(t * m.sr); x[i:i + len(a)] += a; p = s.split(); l = np.cumsum([0] + [len(w) + 1 for w in p]) / sum(len(w) + 1 for w in p) * (len(a) / m.sr - .06)
         W.append([(w, t + l[j], t + l[j + 1]) for j, w in enumerate(p)])
-    with wave.open(f"{B}/gancho_voz.wav", "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(m.sr); w.writeframes((x * 32000).astype("<i2").tobytes())
-    json.dump(W, open(f"{B}/gancho_tiempos.json", "w")); print(W); sys.exit()
+    with wave.open(f"{B}/gancho{SUF}_voz.wav", "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(m.sr); w.writeframes((x * 32000).astype("<i2").tobytes())
+    json.dump(W, open(f"{B}/gancho{SUF}_tiempos.json", "w")); print(W); sys.exit()
 
 if sys.argv[1] == "sonido":
     import wave, ritmo; ritmo.FIN = FIN
@@ -44,13 +48,13 @@ if sys.argv[1] == "sonido":
     for k, (tt_, pa) in enumerate(((1.5, -.6), (2.3, .5), (2.95, -.3), (3.9, .7))): pon(p, S.campana(1200 + 260 * k, .5) * .5, tt_, .07, pa)   # gotas que pasan cerca
     pon(p, soplo(.7, 300, 2200, .55), GOTA - .35, .30); pon(p, soplo(BUM - ENTRA + .25, 120, 7000, .97), ENTRA - .25, .75); s = S.tt(BUM - ENTRA); pon(p, np.sin(2 * np.pi * np.cumsum(60 + 500 * (s / s[-1]) ** 3) / S.SR) * (s / s[-1]) ** 2, ENTRA, .20)
     pon(p, bum(1.6, 140, 25), BUM, 1.5); pon(p, S.trueno(1.35, 1., 3), BUM, 1.1); pon(p, S.trueno(1.35, 1., 8), BUM + .02, .6, .5); p = S.eco(p, .14)
-    v = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{B}/gancho_voz.wav", "-af", f"highpass=f=70,equalizer=f=130:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,aresample={S.SR}", "-ac", "1", "-f", "f32le", "-"], capture_output=True).stdout, "f4").astype(float); v = np.pad(v, (0, N))[:N]; v = v / abs(v).max() * .85; voz = S.eco(np.stack([v, v], 1), .06)
+    v = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{B}/gancho{SUF}_voz.wav", "-af", f"highpass=f=70,equalizer=f=130:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,aresample={S.SR}", "-ac", "1", "-f", "f32le", "-"], capture_output=True).stdout, "f4").astype(float); v = np.pad(v, (0, N))[:N]; v = v / abs(v).max() * .85; voz = S.eco(np.stack([v, v], 1), .06)
     e = np.minimum(1, np.sqrt(np.maximum(S.fil(v ** 2, 5, o=1), 0)) / .1); x = np.tanh(p * .85) * (1 - .55 * e)[:, None] * .85; m = np.tanh((voz + x) * .9)
-    f = np.minimum(1, (FIN - T) / .12)[:, None]; S.guardar("gancho_crudo", m * f); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{B}/gancho_crudo.wav", "-af", "volume=1.5dB,alimiter=limit=0.84:level=0:attack=2:release=60", f"{B}/gancho_mezcla.wav"], check=True); sys.exit()
+    f = np.minimum(1, (FIN - T) / .12)[:, None]; S.guardar(f"gancho{SUF}_crudo", m * f); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{B}/gancho{SUF}_crudo.wav", "-af", "volume=1.5dB,alimiter=limit=0.84:level=0:attack=2:release=60", f"{B}/gancho{SUF}_mezcla.wav"], check=True); sys.exit()
 
 import gl, json, escenas as E
 from gl import W, H, lineas
-E.SUB[:] = [[tuple(w) for w in g] for g in json.load(open(f"{B}/gancho_tiempos.json"))]; E._sub.clear()
+E.SUB[:] = [[tuple(w) for w in g] for g in json.load(open(f"{B}/gancho{SUF}_tiempos.json"))]; E._sub.clear()
 ciudad = gl.Pase(gl.RUIDO + """uniform vec3 C; uniform mat3 M; uniform float foc,luz,t,ch,kch,dia; 
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y);}
 float alt(vec2 c){ if(c==vec2(0.)) return 2.6; float a=h1(c+3.1),r=length(c); return .22+1.25*a*a*smoothstep(26.,3.,r)+.12*h1(c+9.); }
