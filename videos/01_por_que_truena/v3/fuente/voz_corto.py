@@ -1,0 +1,5 @@
+"""Narración del corto completo (sin el gancho, que ya está). GEMINI_API_KEY por entorno. python voz_corto.py <salida.wav>"""
+import sys, voz_gemini as G
+ESTILO = "Leé esto como narrador hombre argentino, de Buenos Aires, con acento rioplatense marcado (la ll y la y suenan 'sh'). Voz grave, cercana e intrigante, con energía y asombro, como quien le cuenta algo increíble a un amigo; ritmo ágil y natural, nada de locutor de publicidad. Hacé una pausa clara de un segundo entre renglón y renglón. Decí sólo el texto:\n"
+TEXTO = ["Fue el aire.", "El rayo lo calienta a veintiocho mil grados.", "Cinco veces la superficie del Sol.", "Y el aire, de golpe, se infla... ¡y explota!", "Ese empujón cruza la ciudad... hasta tu oreja.", "Eso es el trueno.", "¿Y por qué retumba?", "Porque el rayo mide kilómetros, y el ruido de cada parte te llega en distinto momento.", "¿Querés saber a cuánto cayó? Contá desde la luz.", "Uno.", "Dos.", "Tres.", "Tres segundos: un kilómetro.", "Así que no, no truena el rayo.", "Es el aire, gritando."]
+if __name__ == "__main__": print(G.decir("\n".join(TEXTO), "Algenib", sys.argv[1], ESTILO))
