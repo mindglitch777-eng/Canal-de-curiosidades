@@ -20,6 +20,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
+- `videos/01_por_que_truena/v2/`: gancho nuevo, en revisión, con su código (`fuente/gancho2.py` y `fuente/voz_hombre.py`).
 - `videos/01_por_que_truena/descartado_v1/fuente/`: código del piloto. El motor de dibujo (`gl.py`) y el sonido (`sonido.py`) se pueden reutilizar.
 
 ## Archivos pesados
