@@ -1,0 +1,5 @@
+Orden: `voz_cerebro.py <wav>` (narración, clave en GEMINI_API_KEY) -> `cerebro.py voz <wav>` -> `hacer.sh <salida.mp4>` (sonido, imagen en cuatro procesos y unión). `cerebro.py prueba <carpeta> t...` saca capturas.
+Los .py y `hacer.sh` van en `src/`; los .wav, los .json y `m.ttf` (Montserrat de `marca/fuente`, pasada a TTF) en `build/`; los PNG de `neo_cap.tar` (video 01) sueltos en `neo_cap/`. Render: alrededor de un minuto en 4 núcleos, sin GPU.
+Los tiempos de todos los planos y los cortes de la voz están en `guion.py`. Si se graba otra voz, hay que actualizar ahí desde y hasta de cada frase.
+Para reutilizar: `personajes.py` (cabezones y nubes del video 03) y `ruiditos.py` (efectos de sonido del 03) ya vienen separados del video. En `cerebro.py`: `cerebro` (el editor), `mano` (guante), `ojazo`, `cara_cerca`, `tijera`, `placita` (paisaje), `borronea` (corrimiento de cámara), `cuadrito` (cuadro de película), `llama`.
+El video es un bucle: las manos tapan la pantalla y la última frase ("¿quién decide lo que ves?") se contesta con la primera ("Tu cerebro...").
