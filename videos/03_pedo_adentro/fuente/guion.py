@@ -1,0 +1,7 @@
+"""Tiempos de "Si lo oliste, ya lo tenés adentro": los comparten la imagen y el sonido. En segundos."""
+FIN, VEL = 29.7, 1.15
+NARIZ, ENTRA, HUECO, SALTO, TUNEL, MOCO, INOC, SELLO, CULP, ZUMO, ESTAD, UNO, BUCH, CORRE, CUCH, PILE, TIBU, SNIF, QUIEN, TODOS, NEOS, OTRAVEZ = 1.42, 2.15, 3.0, 4.0, 5.3, 7.15, 9.12, 11.42, 12.32, 13.72, 15.08, 16.3, 17.92, 18.7, 20.1, 21.85, 23.85, 24.85, 25.8, 27.5, 28.25, 29.1
+# (texto, desde y hasta en la grabación, momento en el corto)
+VOZ = [("Si lo oliste...", .28, 1.17, .10), ("", 1.17, 1.93, .874), ("ya lo tenés adentro.", 1.93, 3.44, 1.535), ("Oler es eso:", 4.46, 5.62, 3.0), ("pedacitos del pedo,", 5.62, 6.62, 4.01), ("tirándose de cabeza por tu nariz.", 6.62, 9.16, 4.88), ("¡Y se te quedan pegados en el moco!", 10.16, 12.23, 7.2),
+       ("Igual, casi todo el pedo es inocente.", 13.6, 15.98, 9.2), ("No huele a nada.", 16.25, 17.14, 11.4), ("El culpable es uno...", 18.5, 19.88, 12.4), ("cada 40.000.", 20.3, 21.63, 13.8), ("Un estadio lleno,", 23.05, 24.35, 15.15), ("¡y uno solo sin bañarse!", 24.35, 26.08, 16.28),
+       ("¿Y tu nariz?", 27.15, 27.86, 18.0), ("Lo encuentra igual.", 27.86, 29.29, 18.7), ("Tirá media cucharadita de ese gas", 30.48, 32.40, 20.15), ("en una pileta olímpica llena de aire...", 32.40, 34.64, 21.82), ("¡y hay narices que lo huelen!", 35.7, 37.37, 24.1), ("Así que no preguntes quién fue.", 38.62, 40.40, 25.85), ("Ya lo tenemos todos.", 40.75, 42.45, 27.55), ("Porque...", 43.8, 44.27, 29.15)]
