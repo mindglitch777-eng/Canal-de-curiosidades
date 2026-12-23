@@ -8,6 +8,7 @@ Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
 
 | Video | Estado | Descarga |
 |---|---|---|
+| **El cuervo que se acuerda de tu cara, en plastilina (47 s)** | En revisión | [Para YouTube (72 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/31_cuervo_rencoroso/cuervo_rencoroso.mp4) · [Liviano, para el celular (11 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/31_cuervo_rencoroso/cuervo_rencoroso_liviano.mp4) |
 | **¿Por qué truena? Video completo (47 s)** | En revisión | [Para YouTube (65 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v3/por_que_truena_v3.mp4) · [Liviano, para el celular (28 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v3/por_que_truena_v3_liviano.mp4) |
 | **Si lo oliste, ya lo tenés adentro. Video completo (30 s)** | En revisión | [Para YouTube (30 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/03_pedo_adentro/si_lo_oliste.mp4) · [Liviano, para el celular (13 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/03_pedo_adentro/si_lo_oliste_liviano.mp4) |
 | ¿Por qué truena? Gancho en dibujo animado (7,5 s) | En revisión | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v2/gancho_v3_dibujo.mp4) |
