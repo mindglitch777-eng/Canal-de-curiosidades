@@ -20,7 +20,8 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 ## Dónde está cada cosa
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
-- `estilos/`: tres estilos nuevos sobre la misma escena, en elección (plastilina, papel, historieta). Cómo usarlos en `estilos/LEEME.md`.
+- `estilos/`: tres estilos nuevos sobre la misma escena, plastilina, papel e historieta. **Se eligió plastilina** para los videos nuevos; los anteriores no se rehacen. Cómo usarlos en `estilos/LEEME.md`.
+- `videos/22_cocodrilo_zigzag/`: primer video completo en plastilina, en revisión. Es la base del estilo (`fuente/LEEME.md`).
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
 - `videos/01_por_que_truena/v3/`: video completo vigente, en revisión. Título, descripción y fuentes en `publicacion.md`; cómo se hace, en `fuente/LEEME.md`.
 - `videos/03_pedo_adentro/`: video completo en revisión, con ritmo de gag (más viral, comparaciones locas, un chiste cada 2 segundos). Es la base para ese tono: personajes en `fuente/pedo.py`, tiempos en `fuente/guion.py`.
