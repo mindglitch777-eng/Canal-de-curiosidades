@@ -1,0 +1,5 @@
+Orden: `voz_cleo.py <wav>` (narración, clave en GEMINI_API_KEY) -> `cleo.py voz <wav>` -> `hacer_cleo.sh <salida.mp4>` (sonido, imagen en cuatro procesos y unión). `cleo.py prueba <carpeta> t...` saca capturas.
+Los .py y `hacer_cleo.sh` van en `src/`, junto con los .py de `videos/03_pedo_adentro/fuente/`, que se reutilizan. Los .json de esa carpeta, `cleo_tiempos.json`, los .wav y `m.ttf` (Montserrat de `marca/fuente`, pasada a TTF) van en `build/`; las capas de NEO (`neo_cap.tar` del video 01), en `neo_cap/`. Render: alrededor de un minuto en 4 núcleos, sin GPU.
+Los tiempos de los planos y los cortes de la voz están en `guion_cleo.py`. "Pará, que hay una peor" es la misma toma pasada por `atempo=0.85` y pegada al final de la grabación. Si se graba otra voz, hay que actualizar desde y hasta de cada frase.
+Para reutilizar: `cleo` (Cleopatra), `celu` (celular con cara), `piramide` (se construye con `k`; con `vieja` tiene barba y bastón), `momia` en patineta, `mamut`, `rex`, `estego`, `pista` (línea de tiempo a escala), `desierto`, `selva`.
+El video es un bucle: "deciles:" engancha con "Cleopatra vivió más cerca...".
