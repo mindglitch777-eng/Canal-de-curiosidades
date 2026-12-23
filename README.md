@@ -14,6 +14,10 @@ Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
 | ¿Por qué truena? Gancho anterior, más realista (7,5 s) | Reemplazado por el de dibujo animado | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/v2/gancho_v2.mp4) |
 | ¿Por qué truena? (primer piloto) | **Descartado**: no publicar | [Bajar (13 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/01_por_que_truena/descartado_v1/por_que_truena_DESCARTADO.mp4) |
 
+## Pruebas de estilo
+
+La misma escena de 7 segundos en tres estilos: [comparación](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/estilos/comparacion.mp4) · [plastilina](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/estilos/1_plastilina.mp4) · [papel](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/estilos/2_papel.mp4) · [historieta](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/estilos/3_historieta.mp4)
+
 ## Qué hay acá
 
 | Carpeta | Contenido |
@@ -21,6 +25,7 @@ Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
 | `neo/` | NEO en 3D, su código y sus imágenes (diseño aprobado) |
 | `logo/` | Logo en SVG y PNG (diseño aprobado) |
 | `marca/fuente/` | Tipografía Montserrat ExtraBold y su licencia |
+| `estilos/` | Pruebas de estilo visual y su código |
 | `videos/` | Una carpeta por video |
 
 Las reglas para producir están en [CLAUDE.md](CLAUDE.md).
