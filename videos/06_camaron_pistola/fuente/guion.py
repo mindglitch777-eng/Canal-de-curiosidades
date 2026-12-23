@@ -1,0 +1,7 @@
+"""Tiempos de "Este camarón tiene una pistola": los comparten la imagen y el sonido. En segundos."""
+FIN, VEL = 33.0, 1.17
+PUM, SOLC, DEDO, GYM, RAP, CLAC, MULTA, BURB, APLA, CALOR, TERMO, SOL, ENTERA, GOLPE, ZAS, GUERRA, SONAR, ROBO, OTRA, FINAL = 1.28, 3.0, 4.9, 6.4, 8.55, 9.72, 10.75, 12.05, 13.3, 14.4, 15.75, 17.2, 19.75, 21.95, 22.62, 24.65, 26.95, 28.9, 30.15, 31.45
+# (texto, desde y hasta en la grabación, momento en el corto)
+VOZ = [("Este camarón...", .20, 1.36, .15), ("dispara burbujas casi tan calientes como la superficie del Sol.", 2.70, 6.69, 1.36), ("Y es más chico que tu dedo.", 8.20, 9.61, 5.0), ("Pero una pinza se la pasó en el gimnasio.", 10.96, 12.97, 6.55), ("La cierra tan rápido... que el agua sale a 90 por hora.", 14.29, 18.0, 8.7),
+       ("¡Y se abre una burbuja!", 19.35, 20.53, 12.15), ("El mar la aplasta...", 21.82, 22.69, 13.4), ("¡y adentro llega a 4.700 grados!", 23.93, 26.91, 14.5), ("El Sol, en la superficie, tiene 5.500.", 28.34, 31.02, 17.3), ("El calor dura tan poco que el mar ni se entera.", 32.45, 34.74, 19.85),
+       ("Pero el golpe...", 36.28, 36.90, 22.05), ("deja a la presa viendo estrellitas.", 37.18, 39.07, 22.85), ("En la Segunda Guerra,", 40.53, 41.41, 24.75), ("hacían tanto ruido...", 41.67, 42.99, 25.68), ("que enloquecían a los sonares.", 43.33, 45.13, 27.08), ("¿Y si le arrancan la pistola?", 46.53, 47.68, 29.0), ("¡Se le agranda la otra!", 49.05, 50.23, 30.25), ("Así que nunca te metas con...", 51.52, 52.88, 31.65)]
