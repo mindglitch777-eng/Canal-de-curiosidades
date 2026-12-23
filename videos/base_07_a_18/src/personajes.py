@@ -37,15 +37,15 @@ def ceja(c, x, y, l, a, w): linea(c, rot(V((-l, 0), (l, 0)), a) + (x, y), w)
 
 # piel, pelo, ropa
 TIPO = [(hx("#FFD2AE"), hx("#D9482F"), hx("#7D5BE0")), (hx("#E9A878"), hx("#3A2440"), hx("#3FA9F0")), (hx("#9A6344"), hx("#2B1B2E"), hx("#FF9A3C")), (hx("#FFC59A"), hx("#5B3426"), hx("#46507A")), (hx("#6E4330"), hx("#241528"), hx("#FF5F8A")), (hx("#FFDDBE"), hx("#FF8A3C"), hx("#2FB88A"))]
-def persona(c, x, y, r, tipo, t, verde=0., boca=0., mx=0., my=0., ab=1., enojo=0., nz=1., brazo=None, sx=1., sy=1., giro=0., infla=0., pup=.5, largo=4.5):
-    """Cabezón con nariz. (x, y): centro de la cabeza. boca: -1 cerrada con asco, 0 neutra, 0 a 1 abierta. brazo: punto al que señala. largo: hasta dónde baja la ropa; con 2.3 tiene piernas y los pies quedan en y + 3.15 r."""
+def persona(c, x, y, r, tipo, t, verde=0., boca=0., mx=0., my=0., ab=1., enojo=0., nz=1., brazo=None, sx=1., sy=1., giro=0., infla=0., pup=.5, largo=4.5, cuerpo=True):
+    """Cabezón con nariz. (x, y): centro de la cabeza. boca: -1 cerrada con asco, 0 neutra, 0 a 1 abierta. brazo: punto al que señala. largo: hasta dónde baja la ropa; con 2.3 tiene piernas y los pies quedan en y + 3.15 r. cuerpo=False: sólo la cabeza."""
     pi_, pe, ro = TIPO[tipo]; pl = mez(pi_, hx("#9BD35A"), .75 * verde); f = lambda P: rot(np.asarray(P, float) * (r * sx, r * sy), giro) + (x, y); w = max(5, r * .045); g = lambda px, py: tuple(f(V((px, py)))[0])
     
-    if largo < 4:
+    if largo < 4 and cuerpo:
         for s in (-1, 1): pieza(c, f(caja(s * .48 - .26, largo - .3, s * .48 + .26, largo + .7, .08)), hx("#3A3F78"), w); pieza(c, f(caja(s * .56 - .36, largo + .55, s * .56 + .36, largo + .85, .14)), TINTA, w)
-    cu = curva(V((-.35, .75), (-.95, 1.05), (-1.12, 1.9 if largo > 4 else 1.6), (-1.1 if largo > 4 else -1.0, largo), (1.1 if largo > 4 else 1.0, largo), (1.12, 1.9 if largo > 4 else 1.6), (.95, 1.05), (.35, .75), (-.35, .75)), 8); pieza(c, f(cu), ro, w, centro=g(0, 2))
-    if tipo == 3: pieza(c, f(V((-.35, .85), (0, 1.35), (.35, .85))), BLA, w * .7); pieza(c, f(V((-.10, 1.1), (.10, 1.1), (.17, 2.1), (0, 2.35), (-.17, 2.1))), ROJO, w * .7)
-    if tipo == 5: pieza(c, f(V((-.12, 1.05), (.12, 1.05), (.12, largo - .1), (-.12, largo - .1))), BLA, w * .5)
+    cu = curva(V((-.35, .75), (-.95, 1.05), (-1.12, 1.9 if largo > 4 else 1.6), (-1.1 if largo > 4 else -1.0, largo), (1.1 if largo > 4 else 1.0, largo), (1.12, 1.9 if largo > 4 else 1.6), (.95, 1.05), (.35, .75), (-.35, .75)), 8); cuerpo and pieza(c, f(cu), ro, w, centro=g(0, 2))
+    if tipo == 3 and cuerpo: pieza(c, f(V((-.35, .85), (0, 1.35), (.35, .85))), BLA, w * .7); pieza(c, f(V((-.10, 1.1), (.10, 1.1), (.17, 2.1), (0, 2.35), (-.17, 2.1))), ROJO, w * .7)
+    if tipo == 5 and cuerpo: pieza(c, f(V((-.12, 1.05), (.12, 1.05), (.12, largo - .1), (-.12, largo - .1))), BLA, w * .5)
     if tipo == 0: pieza(c, f(circ(0, -1.22, .40, 30)), pe, w); pieza(c, f(curva(V((-.92, .35), (-1.02, -.4), (-.6, -1.05), (0, -1.2), (.6, -1.05), (1.02, -.4), (.92, .35), (0, .6), (-.92, .35)), 8)), pe, w)
     if tipo == 4: a = np.linspace(0, 2 * pi, 90, endpoint=False); q = 1.22 + .13 * np.abs(np.sin(a * 5.5)); pieza(c, f(np.stack([q * np.cos(a) * .98, q * np.sin(a) * .95 - .28], 1)), pe, w, centro=g(0, -.3))
     for s in (-1, 1):

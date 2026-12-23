@@ -6,34 +6,64 @@
 1.0
 ],
 [
-"Segundo cero: un estornudo normal. Vuela la servilleta.",
+"Segundo cero: un estornudo normal.",
 6.58,
+8.735,
+1
+],
+[
+"Vuela la servilleta.",
+9.117,
 10.2,
-0.95
+1
 ],
 [
-"Segundo uno: el doble. Vuela la sopa.",
+"Segundo uno: el doble.",
 12.45,
+14.414,
+1
+],
+[
+"Vuela la sopa.",
+14.672,
 15.64,
-0.9
+1
 ],
 [
-"Dos: vuela el peluquín del abuelo.",
+"Dos:",
 17.85,
+18.337,
+1
+],
+[
+"vuela el peluquín del abuelo.",
+18.536,
 20.13,
-0.94
+1
 ],
 [
-"Tres: ya es un huracán. Vuela el abuelo.",
+"Tres: ya es un huracán.",
 22.34,
-25.51,
-0.84
+24.235,
+1
 ],
 [
-"Cuatro: vuela el techo.",
+"Vuela el abuelo.",
+24.509,
+25.51,
+1
+],
+[
+"Cuatro:",
 27.71,
+28.26,
+1
+],
+[
+"vuela el techo.",
+28.537,
 29.52,
-0.81
+1
 ],
 [
 "Cinco: tu moco va más rápido que un auto de Fórmula Uno.",
