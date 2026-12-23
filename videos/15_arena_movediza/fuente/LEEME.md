@@ -1,0 +1,1 @@
+Este video usa la base común `videos/base_07_a_18/` (instalación y orden de trabajo en su `LEEME.md`) y las piezas de `extra.py`, que está en `src/` de esa base. Copiar `arena.py` a `src/` y correr `python arena.py voz` y `python arena.py hacer salida.mp4`. La grabación (`nar_arena.wav`) no está en el repositorio: vive en la carpeta del proyecto.
