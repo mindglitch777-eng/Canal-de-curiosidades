@@ -23,6 +23,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
 - `videos/01_por_que_truena/v3/`: video completo vigente, en revisión. Título, descripción y fuentes en `publicacion.md`; cómo se hace, en `fuente/LEEME.md`.
 - `videos/03_pedo_adentro/`: video completo en revisión, con ritmo de gag (más viral, comparaciones locas, un chiste cada 2 segundos). Es la base para ese tono: personajes en `fuente/pedo.py`, tiempos en `fuente/guion.py`.
+- `videos/32_saltamos_todos/`: video en plastilina, en revisión. Multitudes que saltan juntas y gente alrededor del planeta en `fuente/src/`; cómo se hace, en `fuente/LEEME.md`.
 - `videos/01_por_que_truena/v2/`: ganchos de prueba con su código. El último es `gancho_v3_dibujo.mp4` (`fuente/dibujo.py` y `fuente/voz_gemini.py`); `gancho_v2.mp4` es el anterior, más realista.
 - `videos/01_por_que_truena/descartado_v1/fuente/`: código del piloto. El motor de dibujo (`gl.py`) y el sonido (`sonido.py`) se pueden reutilizar.
 
