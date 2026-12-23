@@ -1,0 +1,8 @@
+"""Tiempos de "Tu cerebro te tapa los ojos": los comparten la imagen y el sonido. En segundos."""
+FIN, VEL = 28.6, 1.17
+ZAS, FLAP, AVISA, MOVES, FOTO, EDIT, CHAC1, CHAC2, PEGA, CINTA, NADA, CINE, ESPEJO, OJO, SALTA, VISTE, NO, NUNCA, CELU, MUEVEN, FINAL, QUIEN, TAPA = 1.28, 2.45, 4.55, 5.82, 7.45, 8.82, 9.66, 9.98, 10.72, 11.50, 12.28, 13.86, 16.62, 18.02, 19.36, 20.18, 21.15, 21.75, 23.08, 25.25, 26.62, 27.35, 28.26
+SALTOS = (19.36, 20.42, 20.78, 21.62, 22.30)      # cada vez que la mirada cambia de ojo en el espejo, y el cerebro corta
+# (texto, desde y hasta en la grabación, momento en el corto)
+VOZ = [("Tu cerebro te tapa los ojos.", .03, 2.72, .08), ("Más de 100.000 veces por día.", 2.95, 5.29, 2.50), ("¡Y no te avisa!", 5.65, 6.95, 4.60), ("Cada vez que movés los ojos, la imagen sale toda corrida.", 7.34, 10.60, 5.95), ("¿Y él qué hace?", 11.10, 11.72, 8.90), ("¡Corta esa parte!", 12.22, 13.40, 9.55),
+       ("Pega lo que viene después,", 13.83, 14.85, 10.78), ("y listo:", 15.13, 15.59, 11.78), ("acá no pasó nada.", 15.82, 17.40, 12.33), ("Sumalo: te perdés como una película por día.", 17.89, 20.84, 13.95), ("¿No me creés?", 21.40, 21.82, 16.72), ("Andá al espejo.", 22.36, 22.94, 17.25),
+       ("Mirate un ojo.", 23.66, 24.32, 18.15), ("Ahora, el otro.", 25.14, 25.75, 19.18), ("¿Los viste moverse?", 26.43, 27.17, 20.22), ("No.", 27.83, 28.18, 21.18), ("Y nunca los vas a ver.", 28.61, 30.15, 21.66), ("Ahora filmate haciendo lo mismo.", 30.79, 32.66, 23.20), ("¡Se mueven!", 33.35, 34.35, 25.28), ("Entonces...", 35.03, 35.55, 26.72), ("¿quién decide lo que ves?", 35.98, 37.05, 27.36)]
