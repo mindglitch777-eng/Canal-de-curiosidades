@@ -11,6 +11,8 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - Nada de 3D complicado que lleve horas por video.
 - El fenómeno es el protagonista; NEO acompaña y no es totalmente principal.
 
+**Intensidad obligatoria (regla fija de todo el canal):** todo exagerado, con frases fuertísimas de principio a fin; nada recto, burocrático ni "correcto". Quien cuenta no puede creer lo que dice. Se exagera el tono, la comparación y la imagen, sin inventar datos. Voz: Puck, sacada. Detalle y ejemplos en la sección "Intensidad" de `ESTRUCTURA_VIRAL.md`.
+
 **Estructura obligatoria desde el video 33:** leer `ESTRUCTURA_VIRAL.md` y pasar cada guion por `guiones/revisar.py` antes de grabar la voz.
 
 ## Marca
