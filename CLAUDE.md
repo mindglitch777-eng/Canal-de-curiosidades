@@ -11,6 +11,8 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - Nada de 3D complicado que lleve horas por video.
 - El fenómeno es el protagonista; NEO acompaña y no es totalmente principal.
 
+**Estructura obligatoria desde el video 33:** leer `ESTRUCTURA_VIRAL.md` y pasar cada guion por `guiones/revisar.py` antes de grabar la voz.
+
 ## Marca
 - Paleta: azul noche `#101B2B`, ámbar `#F4A940`, turquesa `#42D6D0`, marfil `#F3F0E8`.
 - NEO y el logo están aprobados: no cambiar su diseño sin autorización.
@@ -18,6 +20,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - Cada escena explica algo. Verificar los datos y anotar las fuentes en `publicacion.md`.
 
 ## Dónde está cada cosa
+- `guiones/`: guiones listos para producir, sus fuentes (`FUENTES.md`) y el revisor.
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
