@@ -25,6 +25,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - `videos/03_pedo_adentro/`: video completo en revisión, con ritmo de gag (más viral, comparaciones locas, un chiste cada 2 segundos). Es la base para ese tono: personajes en `fuente/pedo.py`, tiempos en `fuente/guion.py`.
 - `videos/01_por_que_truena/v2/`: ganchos de prueba con su código. El último es `gancho_v3_dibujo.mp4` (`fuente/dibujo.py` y `fuente/voz_gemini.py`); `gancho_v2.mp4` es el anterior, más realista.
 - `videos/01_por_que_truena/descartado_v1/fuente/`: código del piloto. El motor de dibujo (`gl.py`) y el sonido (`sonido.py`) se pueden reutilizar.
+- `publicar/`: subida automática a YouTube (`publicar/LEEME.md`). Al terminar un video, sumarlo a la cola con `publicar/sumar.py`; sólo se aprueba (`--aprobar`) cuando la persona dio el visto bueno.
 
 ## Archivos pesados
 GitHub rechaza archivos de más de 100 MB y avisa desde 50 MB. No subir capas de render ni pistas WAV: del piloto quedaron afuera esas capas, las pistas de audio y el video en 1080x1920.

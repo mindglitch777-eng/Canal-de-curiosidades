@@ -1,0 +1,8 @@
+{
+  "activo": false,
+  "zona": "America/Argentina/Buenos_Aires",
+  "horarios": ["12:30", "18:30", "21:30"],
+  "adelanto_horas": 48,
+  "categoria": "27",
+  "idioma": "es"
+}
