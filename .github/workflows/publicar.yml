@@ -1,0 +1,55 @@
+name: Publicar en YouTube
+
+on:
+  schedule:
+    # Una vez por día, 6:17 de Argentina. Deja programados en YouTube los videos
+    # de las próximas 48 horas: YouTube los publica a la hora exacta aunque
+    # GitHub corra tarde o se saltee un día.
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        type: choice
+        default: revisar
+        options:
+          - revisar
+          - programar
+          - publicar_ahora
+      numero:
+        description: "Número del video (sólo para publicar_ahora)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-youtube
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      # El repositorio pesa 2 GB: se baja sólo la carpeta publicar/.
+      - uses: actions/checkout@v7
+        with:
+          # Siempre lo último de la rama, no el commit que disparó la corrida:
+          # si no, una corrida en espera o repetida vería un estado viejo.
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: publicar
+          filter: blob:none
+          persist-credentials: false
+      - name: Publicar
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RAMA: ${{ github.event.repository.default_branch }}
+          ACCION: ${{ inputs.accion || 'programar' }}
+          NUMERO: ${{ inputs.numero }}
+        run: python3 publicar/publicar.py
