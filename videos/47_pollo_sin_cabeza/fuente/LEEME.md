@@ -1,0 +1,1 @@
+Ver `videos/43_dedos_arrugados/fuente/LEEME.md`: la base es común desde el video 43. Las piezas nuevas (granja de día, personas con ropa, animales, llamas, carteles) están en `base/comun2.js`, que usan los videos 46 en adelante.

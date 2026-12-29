@@ -11,6 +11,10 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - Nada de 3D complicado que lleve horas por video.
 - El fenómeno es el protagonista; NEO acompaña y no es totalmente principal.
 
+## Estilo y voz vigentes (elegidos el 2026-12-28)
+Estilo radiografía (cuerpo transparente, el mecanismo visto por dentro) y voz Iapetus, español latino neutro, tranquila. Reemplaza a los estilos y voces anteriores. Base de código: `videos/43_dedos_arrugados/fuente/LEEME.md` (motor en el 42).
+Gancho: ni la primera frase ni el primer cuadro dan la respuesta; el medio descarta respuestas falsas y la verdadera llega cerca del final.
+
 ## Marca
 - Paleta: azul noche `#101B2B`, ámbar `#F4A940`, turquesa `#42D6D0`, marfil `#F3F0E8`.
 - NEO y el logo están aprobados: no cambiar su diseño sin autorización.
