@@ -8,6 +8,9 @@ Canal de YouTube Shorts de curiosidades animadas, con NEO como acompañante.
 
 | Video | Estado | Descarga |
 |---|---|---|
+| **La bomba con mil murciélagos. Video completo (50 s)** | En revisión | [Para YouTube (20 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/48_bomba_de_murcielagos/bomba_de_murcielagos.mp4) |
+| **El pollo que vivió 18 meses sin cabeza. Video completo (50 s)** | En revisión | [Para YouTube (13 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/47_pollo_sin_cabeza/pollo_sin_cabeza.mp4) |
+| **La lluvia de carne de Kentucky. Video completo (46 s)** | En revisión | [Para YouTube (28 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/46_lluvia_de_carne/lluvia_de_carne.mp4) |
 | **La grasa que se sopla. Video completo (42 s)** | En revisión | [Para YouTube (20 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/45_grasa_que_se_sopla/grasa_que_se_sopla.mp4) |
 | **La panza que ruge. Video completo (44 s)** | En revisión | [Para YouTube (26 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/44_panza_que_ruge/panza_que_ruge.mp4) |
 | **Los dedos arrugados. Video completo (45 s)** | En revisión | [Para YouTube (19 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/videos/43_dedos_arrugados/dedos_arrugados.mp4) |

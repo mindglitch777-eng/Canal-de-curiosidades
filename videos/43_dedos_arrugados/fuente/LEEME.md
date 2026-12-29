@@ -9,3 +9,5 @@
 6. ffmpeg como en el 42. `python3 base/oir.py video.mp4` transcribe el audio para controlar.
 
 Reutilizable: 43, mano con venas y nervios que se arruga y pasa de piel a radiografía, cerebro con tablero, esponja. 44, ascensor con gente que mira, intestino en radiografía, túnel con ola, escoba con cara, bacterias, hamburguesa. 45, balanza, cuerpo con panza que crece y baja, bolita de grasa, vaso sanguíneo, pulmones, gas que se sopla, inodoro con cara, segunda persona.
+
+Desde el video 46 `arma.py` suma también `base/comun2.js`: `persona(color, [camisa, pantalón, zapatos])`, `animal(cápsulas…)` con `.rx(0 a 1)` para volverlo transparente, `granja(x)`, `domo(x)` (cielo), `llama()`, `placa`, `equis`, `tilde`. Pollo en el 47, buitres y carne en el 46, murciélagos, bomba, avión, auto y base en el 48. El motor y `escena.js` comparten nombres: si el navegador avisa "already been declared", cambiar el nombre.

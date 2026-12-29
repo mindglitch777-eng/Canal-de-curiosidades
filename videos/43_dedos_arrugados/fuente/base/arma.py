@@ -19,4 +19,4 @@ r("vec3 N=normalize(n),E=normalize(v);","vec3 N=normalize(n),E=normalize(v);floa
 r("gl_FragColor=vec4(c*tn,mix(op,.97,r));","if(sk>0.){float L=max(dot(N,normalize(vec3(-.75,.35,.5))),0.),L2=max(dot(N,normalize(vec3(.8,-.1,.35))),0.);vec3 h=vec3(.98,.62,.45)*(.16+.95*L)+vec3(.12,.42,.62)*L2*.7+vec3(.45,.8,.9)*pow(f,3.)*.5+vec3(1.,.9,.8)*pow(max(dot(N,normalize(vec3(-.4,.5,.75))),0.),24.)*.35;h*=1.-.38*a3.z*(1.-smoothstep(.1,.75,H/max(a3.z,.01)));c=mix(c,h,sk);}else c+=vec3(.2,.75,.85)*a3.z*H*.35;gl_FragColor=vec4(c*tn,mix(mix(op,.97,r),1.,sk));")
 s+=open('base/comun.js',encoding='utf-8').read()
 for d in sys.argv[1:]:
-    open(d+'/p.html','w',encoding='utf-8').write(s+open(d+'/escena.js',encoding='utf-8').read()+"\nwindow.ready=1;\n</script>")
+    open(d+'/p.html','w',encoding='utf-8').write(s+(open('base/comun2.js',encoding='utf-8').read() if int(d)>45 else '')+open(d+'/escena.js',encoding='utf-8').read()+"\nwindow.ready=1;\n</script>")
