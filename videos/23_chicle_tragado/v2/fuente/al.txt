@@ -1,0 +1,216 @@
+sandbox image: sherpa_onnx has loaded rewritten copies of base-encoder.int8.onnx and base-decoder.int8.onnx. They gave the same results as the originals on a test clip in this sandbox, and should use less CPU. No action is needed. To turn this off, set SANDBOX_SHERPA_ONNX_WHISPER_FILES=0 in the environment before sherpa_onnx is imported.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+[0.05, 1.29, 'Te tragaste un chicle.', 'te tracaste un cicle']
+[1.9, 4.13, 'Te dijeron que se queda siete años en tu panza.', 'te dijeron que se queda siete anos en tu panza']
+[4.65, 5.61, 'Es mentira.', 'es mentira']
+[5.75, 6.05, 'Pero', 'risas']
+[6.16, 8.61, 'hubo un niño... al que casi le pasa.', 'pero hubo un nino al que casi le pasa']
+[9.17, 10.4, 'Vamos a seguir el tuyo.', 'vamos a seguir el tuyo']
+[10.94, 12.25, 'Baja por este tubo...', 'baja por este tubo']
+[12.78, 14.75, 'y cae en un pozo de ácido.', 'y cae en un pozo de acido']
+[15.28, 17.67, 'El ácido le quita el azúcar, le quita el sabor.', 'el ha sido le quita el azucar le quita el sabor']
+[18.04, 18.8, 'Pero la goma...', 'pero la goma']
+[19.07, 20.08, 'ni se entera.', 'ni se entera']
+[20.59, 22.24, 'Tu cuerpo no puede deshacerla.', 'tu cuerpo no puede deshacerla']
+[22.98, 23.65, 'Entonces,', 'entonces']
+[23.74, 24.48, '¿se queda pegada?', 'se queda pegada']
+[25.07, 25.28, 'No.', 'no']
+[25.82, 27.92, 'Porque tu intestino nunca deja de empujar.', 'porque tu intestino nunca deja de empujar']
+[28.52, 29.36, 'Una ola,', 'una hola']
+[29.61, 30.39, 'y otra,', 'y otra']
+[30.74, 31.38, 'y otra.', 'y otra']
+[31.85, 33.91, 'Metros y metros de curvas.', 'metros y metros de curvas']
+[34.39, 35.19, 'Y en unos días...', 'y en unos dias']
+[35.49, 35.88, 'sale.', 'sale']
+[36.47, 37.91, 'Casi igual que como entró.', 'que asi igual que como entro']
+[38.68, 39.28, 'Pero ahora,', 'pero ahora']
+[39.42, 40.1, 'lo peor.', 'lo peor']
+[40.63, 42.16, '¿Qué pasa si te tragas uno', 'que pasa si te tragas uno']
+[42.24, 43.32, 'todos los días?', 'todos los dias']
+[44.0, 47.02, 'Un niño de cuatro años se tragaba entre cinco y siete por día.', 'un nino de cuatro anos se tragaba entre cinco y siete por dia']
+[47.37, 48.23, 'Se los daban de premio.', 'se los daban de premio']
+[48.62, 49.35, 'Adentro,', 'adentro']
+[49.56, 50.18, 'se pegaron', 'se pegaron']
+[50.23, 50.74, 'todos.', 'donde']
+[51.06, 52.13, 'Una sola masa,', 'una sola masa']
+[52.34, 53.45, 'que ya no podía salir.', 'que ya no podia salir']
+[54.24, 56.19, 'Los médicos se la tuvieron que sacar a mano.', 'los medicos se la tuvieron que sacar a mano']
+[56.59, 57.58, 'Y se estiraba...', 'y se estiraba']
+[57.75, 58.76, 'como un caramelo.', 'como un caramelo']
+[59.59, 60.71, 'Uno solo, tranquilo:', '1 solo tranquilo']
+[60.81, 61.44, 'no pasa nada.', 'no pasa nada']
+[62.03, 62.87, 'Todos los días,', 'todos los dias']
+[63.26, 63.56, 'no.', 'no']
+[64.55, 66.3, '¿Cuántos te tragaste tú en toda tu vida?', 'cuantos te tragaste tu en toda tu vida']
+[66.93, 67.63, 'Dime la verdad.', 'dime la verdad']
