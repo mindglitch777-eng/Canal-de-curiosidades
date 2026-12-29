@@ -1,0 +1,1 @@
+{"cuenta": [["Tienes cinco segundos.", "Se acabó el tiempo.", 5]], "fx": [["Bajaste diez", "subida", 0.2], ["Se acabó", "mal", 0.3], ["No. Diez", "mal", 0.2], ["¡Faltan", "boom", 0.35], ["y la rompen", "crac", 0.4, 0.3], ["La soplaste", "soplo", 0.6], ["salieron por", "soplo", 0.4], ["una lechuga", "ding", 0.25], ["soplar más", "soplo", 0.3]]}

@@ -18,6 +18,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 - Cada escena explica algo. Verificar los datos y anotar las fuentes en `publicacion.md`.
 
 ## Dónde está cada cosa
+- `videos/base_lamina/LEEME.md`: motor de dibujo de los once videos rehechos (`videos/NN_nombre/v2/`), con voz Iapetus y español neutro. Es la base más nueva.
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.
