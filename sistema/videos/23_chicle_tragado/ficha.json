@@ -1,0 +1,24 @@
+{
+ "numero": 23,
+ "nombre": "chicle_tragado",
+ "titulo": "Te tragaste un chicle",
+ "motor": "asco",
+ "formato": "largo",
+ "destinatario": "quien se traga los chicles",
+ "respuesta": "se pegaron todos.",
+ "giro": "Pero ahora, lo peor.",
+ "heredado": true,
+ "fuentes": [
+  "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest",
+  "https://culinarylore.com/food-science:what-really-happens-to-swallowed-gum/",
+  "https://pubmed.ncbi.nlm.nih.gov/9685468/"
+ ],
+ "notas": "- No se queda siete años; el movimiento del intestino lo empuja y sale en unos días. Los endulzantes se deshacen, la goma base casi no se digiere: https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest\n- El niño de cuatro años y medio, entre cinco y siete chicles por día, dados de premio, masa sacada a mano y con textura de caramelo que se estira: https://culinarylore.com/food-science:what-really-happens-to-swallowed-gum/ y el trabajo original, Milov y otros, Pediatrics, 1998: https://pubmed.ncbi.nlm.nih.gov/9685468/\n- \"No pasa nada\" vale para un chicle suelto en una persona sana. No es consejo médico.\n- Simplificaciones: el ácido no toca al chicle con gafas de sol, y el intestino está dibujado más corto.",
+ "textos": {
+  "youtube_titulo": "Te tragaste un CHICLE. Esto pasa adentro 😳 #shorts",
+  "youtube_descripcion": "No se queda siete años. Pero a un niño que se tragaba entre cinco y siete por día casi le pasa. ¿Cuántos te tragaste tú? #curiosidades #cuerpohumano #ciencia",
+  "tiktok": "Un niño se tragaba 7 chicles por día… mira cómo terminó 😳 #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "No se queda siete años. Pero a un niño que se tragaba entre cinco y siete por día casi le pasa. ¿Cuántos te tragaste tú? #curiosidades #cuerpohumano #ciencia",
+  "comentario": "¿Cuántos chicles te tragaste en tu vida? La verdad 👇"
+ }
+}

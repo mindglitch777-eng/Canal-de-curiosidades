@@ -1,0 +1,38 @@
+# Rutina de cada corrida
+
+La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día, sin releer lo que no cambió.
+
+1. **Preparar.** En la rama de trabajo, traer lo último de git y correr `bash sistema/preparar.sh`. Después, `cd sistema && python3 -m canal hoy`.
+2. **Hacer lo que dice `hoy`, en orden**, y volver a correrlo hasta que diga `nada`, `esperar_permiso`, o que lo que queda no entra en esta corrida. Como mucho **un video nuevo por corrida**.
+
+| Tarea | Qué hacer |
+|---|---|
+| `medir` | Buffer `list_posts` (first 100, includeMetrics, la organización de `config.json`). Guardar la respuesta en un archivo y `python3 -m canal medir archivo`. |
+| `investigar` | HasData, reels de las cuentas indicadas, **de a una** (en paralelo devuelve error 429). `python3 -m canal investigar archivos...` |
+| `temas` | Buscar temas con lo que está funcionando (`python3 -m canal informe`), cada uno con 2 fuentes abiertas de verdad. `python3 -m canal tema tema.json` |
+| `secuela` | Un tema nuevo con el mismo motor y otra situación, con `"viene_de": "<publicacion>"`. No es repetir el video. |
+| `crear` | `python3 -m canal nuevo N nombre --tema ID` y seguir con «Hacer un video». |
+| `terminar` | Seguir el video desde el paso donde quedó. |
+| `programar` | `python3 -m canal plan` da los pedidos exactos. Si falta el archivo: subirlo con `upload_asset(url)`, esperar a que esté listo y `anotar N --asset ID`. Enviar cada pedido **tal cual** con `create_post` y enseguida `anotar N --red RED --id ID --fecha FECHA`. |
+| `esperar_permiso` | Nada. No insistir: la persona ya sabe. |
+| `avisar` | Contarle a la persona, en una línea, qué red falló y cómo se arregla. |
+
+3. **Guardar.** Commit y push a la rama de trabajo. Los datos (métricas, calendario, temas) ya quedan solos en la carpeta privada del proyecto.
+4. **Contar.** Escribirle a la persona sólo si hay un video nuevo aprobado, un ganador, un error que no se pudo resolver o una decisión suya. Si no, silencio.
+
+## Hacer un video
+
+1. **Guion.** Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA.
+2. **Voz.** Sale sola con la clave en `GEMINI_API_KEY`, sólo para ese comando. Nunca escribirla en un archivo. Si se agotó el cupo del día, dejarlo para la próxima corrida.
+3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla. Piezas en `motor/`.
+4. **Mirar.** `python3 -m canal hoja N` y **abrir la imagen**. Arreglar lo que se vea mal y repetir.
+5. **Exportar** con `python3 -m canal exportar N` y **controlar** con `python3 -m canal control N`.
+6. **Jurado.** `python3 -m canal mirar N`, abrir la imagen y contestar las cinco preguntas de `canal/control.py` (`JURADO`) en un json: `{"dibujo": {"bien": true, "que_vi": "..."}, ...}`. Escribir lo que se vio, no lo que se esperaba. Si algo no está bien, va `false` y se arregla. `python3 -m canal aprobar N jurado.json`.
+7. Commit, push y `python3 -m canal enlazar N`.
+
+## Lo que no se hace nunca
+
+- Publicar o programar sin permiso. `permiso.modo` en `config.json` lo cambia sólo la persona.
+- Usar un canal que no esté en `config.json`.
+- Apagar una prueba, bajar un umbral o contestar el jurado sin mirar para que un video pase.
+- Subir claves, métricas o datos personales al repositorio, que es público.

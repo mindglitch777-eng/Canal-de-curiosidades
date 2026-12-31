@@ -1,0 +1,24 @@
+{
+ "numero": 38,
+ "nombre": "cosquillas",
+ "titulo": "No puedes hacerte cosquillas",
+ "motor": "reto",
+ "formato": "largo",
+ "destinatario": "alguien que tengas al lado para hacerle cosquillas",
+ "respuesta": "Porque alguien te delató.",
+ "giro": "Pero unos científicos lograron engañarlo.",
+ "heredado": true,
+ "fuentes": [
+  "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+  "https://www.scientificamerican.com/article/why-cant-a-person-tickle",
+  "https://www.the-scientist.com/why-can-t-we-tickle-ourselves-73123"
+ ],
+ "notas": "- El cerebelo predice lo que vas a sentir cuando te mueves, y la sensación llega apagada; el robot con retrasos de hasta 0,2 segundos la devuelve: https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf\n- Por qué no podemos y para qué sirven: https://www.scientificamerican.com/article/why-cant-a-person-tickle y https://www.the-scientist.com/why-can-t-we-tickle-ourselves-73123\n- Matiz: la sensación baja mucho, no siempre del todo, y hay personas que sí lo logran. Por eso dice \"casi nada\".",
+ "textos": {
+  "youtube_titulo": "No puedes hacerte COSQUILLAS. Pruébalo ahora 🖐️ #shorts",
+  "youtube_descripcion": "Diez segundos, un dedo y tu palma. No vas a sentir casi nada, porque alguien en tu cabeza te delata. Después prueba con otra persona. ¿Cuánto aguantaste? #reto #cerebro #curiosidades",
+  "tiktok": "Hazlo con tu mano ahora 🖐️ y después dásela a alguien. ¿Cuántos segundos aguantaste? #reto #curiosidades #cerebro #sabiasque",
+  "instagram": "Diez segundos, un dedo y tu palma. No vas a sentir casi nada, porque alguien en tu cabeza te delata. Después prueba con otra persona. ¿Cuánto aguantaste? #reto #cerebro #curiosidades",
+  "comentario": "¿Cuántos segundos aguantaste con los ojos cerrados? 👇"
+ }
+}
