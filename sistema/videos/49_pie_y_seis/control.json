@@ -1,0 +1,218 @@
+{
+ "huella": "31de693184e41392600cd555f788322ab60a5dc59e5cd47f471850ba03451bbf",
+ "cuando": "2026-12-31T10:29:30+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "10: Tu pie derecho te va a traicionar en quince segundos."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "Tu pie derecho te va a traicionar en quince segundos."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "58%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "51%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "12 de 17"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (corto: 20 a 36 s)",
+   "dato": "36 s estimados, 92 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "2"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 20 y 36 s",
+   "dato": "34.1 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "34.066667 / 34.048000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "15 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-15.1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-3.8 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 38"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "15.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "92 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 90% (la voz sola, 94%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "14 planos, 2.4 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "5.3 s en el 11.0"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Un pie enojado con ojos que gira dentro de una flecha: es raro y ya muestra el movimiento del reto."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "Sentarse, girar el pie, dibujar el seis, cuenta de cinco y el pie que se da vuelta. Las flechas de color explican el truco sin voz."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré 40 cuadros del mp4 final. Pie, dedo, flechas y rótulos enteros; en el 18 el texto cortado es el barrido entre dos planos."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "Los estudios midieron subir y bajar mano y pie, no círculos. Por eso pregunta si se dio vuelta y si costó menos, y no promete que le pase a todos."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "Al amigo que dice que controla su cuerpo: se prueba sentado, en quince segundos, y da para discutir."
+  }
+ }
+}

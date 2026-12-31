@@ -70,7 +70,13 @@ def rotulos(R, minimo=8):
             for s2, a0, b0, a1, b1 in rs[i + 1:]:
                 if s2 != s and min(x1, a1) - max(x0, a0) > 12 and min(y1, b1) - max(y0, b0) > 14:
                     choque.setdefault(f"{s} / {s2}", []).append(tt)
-    return tuple({k: f"desde {v[0]} s" for k, v in d.items() if len(v) >= minimo} for d in (fuera, choque))
+    def seguidos(v):      # la racha más larga: un mismo texto puede salir de cuadro en dos transiciones
+        mejor, r = [], []
+        for t in v:
+            r = r + [t] if r and float(t) - float(r[-1]) < .05 else [t]
+            mejor = max(mejor, r, key=len)
+        return mejor
+    return tuple({k: f"desde {q[0]} s" for k, v in d.items() for q in [seguidos(v)] if len(q) >= minimo} for d in (fuera, choque))
 
 
 def completo(carpeta, cfg=None):

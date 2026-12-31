@@ -65,6 +65,8 @@ def test_rotulos_cortados_tapados_y_encimados():
     assert set(fuera) == {"CORTADO", "TAPADO"}
     _, choque = control.rotulos({x: [ok, ["B", 300, 550, 700, 650]] for x in t})
     assert set(choque) == {"A / B"}
+    dos = {f"{b + i / 30:.2f}": [["DOS PASADAS", -30, 500, 300, 600]] for b in (1, 5) for i in range(5)}
+    assert control.rotulos(dos) == ({}, {})
     assert control.rotulos({x: [["PASA", -30, 500, 300, 600]] for x in t[:5]}) == ({}, {})     # transición
 
 

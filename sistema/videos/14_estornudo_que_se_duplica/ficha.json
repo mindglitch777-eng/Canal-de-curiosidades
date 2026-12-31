@@ -1,0 +1,23 @@
+{
+ "numero": 14,
+ "nombre": "estornudo_que_se_duplica",
+ "titulo": "No te aguantes un estornudo",
+ "motor": "miedo",
+ "formato": "largo",
+ "destinatario": "quien estornuda para adentro",
+ "respuesta": "Era aire, debajo de la piel.",
+ "giro": "Y ahora, lo peor.",
+ "heredado": true,
+ "fuentes": [
+  "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+  "https://www.healthline.com/health/holding-in-a-sneeze"
+ ],
+ "notas": "- El hombre de 34 años que se tapó la nariz y cerró la boca, el cuello hinchado que crujía, el aire bajo la piel y la semana de hospital; los médicos aclaran que es rarísimo: https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning\n- La presión puede ser entre 5 y 24 veces mayor que la del estornudo; oídos, ojos y garganta: https://www.healthline.com/health/holding-in-a-sneeze Por eso el video dice \"hasta veinte veces\".\n- El personaje es inventado: no representa la cara del paciente real.\n- Simplificaciones: el recorrido del aire y el agujero están exagerados.",
+ "textos": {
+  "youtube_titulo": "Nunca te AGUANTES un estornudo 🤧 #shorts",
+  "youtube_descripcion": "El aire no desaparece. A un hombre de 34 años le hizo un agujero en la garganta. Es rarísimo, pero no vale la pena. #curiosidades #cuerpohumano #salud",
+  "tiktok": "Mándaselo a esa persona que estornuda para adentro 🤧 #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "El aire no desaparece. A un hombre de 34 años le hizo un agujero en la garganta. Es rarísimo, pero no vale la pena. #curiosidades #cuerpohumano #salud",
+  "comentario": "Etiqueta al que estornuda para adentro 👇"
+ }
+}
