@@ -47,7 +47,7 @@ def test_exige_haber_leido_buffer(canal, monkeypatch):
 
 
 def test_uno_por_dia_por_red_y_en_hora_argentina(canal):
-    listo(canal, 4)
+    listo(canal, 4); canal.cfg_prueba(buffer=dict(canal.config()["buffer"], maximo_en_cola=10))
     for red, hora in (("youtube", "20:00"), ("instagram", "21:30")):
         c = [p["cuando"] for p in publicar.plan() if p["red"] == red]
         assert len({x[:10] for x in c}) == 4 and all(x[11:] == hora + "-03:00" for x in c) and c[0].startswith("2027-01-10")
@@ -59,10 +59,22 @@ def test_no_programa_para_ya_mismo(canal, monkeypatch):
 
 
 def test_tope_de_cola(canal):
-    listo(canal, 14); vs = canal.leer("videos.json", {})
+    canal.cfg_prueba(buffer=dict(canal.config()["buffer"], maximo_en_cola=10)); listo(canal, 14); vs = canal.leer("videos.json", {})
     for i in range(1, 5): vs[str(i)]["redes"]["tiktok"] = dict(id=f"t{i}", estado="programado", fecha=f"2027-01-{10 + i}T23:00:00Z")
     canal.guardar("videos.json", vs); p = [x for x in publicar.plan() if x["red"] == "tiktok"]
     assert len(p) == 6 and not {x["cuando"][:10] for x in p} & {f"2027-01-{d}" for d in range(11, 15)}
+
+
+def test_con_la_cola_llena_no_pide_programar(canal):
+    canal.cfg_prueba(buffer=dict(canal.config()["buffer"], maximo_en_cola=1)); listo(canal, 3)
+    assert any(t["hacer"] == "programar" for t in tareas.hoy())
+    for p in publicar.plan(): publicar.anotar(p["numero"], p["red"], id=p["red"], fecha=p["cuando"])
+    assert not publicar.plan() and not any(t["hacer"] == "programar" for t in tareas.hoy())
+
+
+def test_red_en_espera_no_recibe_pedidos(canal):
+    listo(canal); canal.cfg_prueba(redes_en_espera=["youtube"])
+    assert {p["red"] for p in publicar.plan()} == {"tiktok", "instagram"}
 
 
 def test_corte_a_mitad_no_duplica(canal, tmp_path):

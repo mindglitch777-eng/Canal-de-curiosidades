@@ -13,6 +13,11 @@ VIVO = ("borrador", "programado", "publicado")
 FRESCO_HORAS = 3
 
 
+def activas(cfg):
+    """Redes por las que hoy se puede publicar solo. YouTube espera: Buffer gratis no lo deja automático."""
+    return [r for r in REDES if r not in cfg.get("redes_en_espera", [])]
+
+
 def permitido(numero, cfg):
     m = cfg["permiso"]["modo"]
     return not cfg["pausado"] and (m == "todo" or m == "borrador" or (m == "tanda" and int(numero) in cfg["permiso"]["tanda"]))
@@ -91,7 +96,7 @@ def plan(cfg=None):
     if not s or D.ahora() - D.fecha(s) > dt.timedelta(hours=FRESCO_HORAS):
         raise Freno("primero hay que leer Buffer (importar list_posts), para no repetir publicaciones")
     r, vs = [], D.leer("videos.json", {})
-    for red in REDES:
+    for red in activas(cfg):
         cola = sum(1 for v in vs.values() if v.get("redes", {}).get(red, {}).get("estado") in ("borrador", "programado"))
         elegidos = [v for v in banco(red) if permitido(v["numero"], cfg)][:max(0, cfg["buffer"]["maximo_en_cola"] - cola)]
         for v, t in zip(elegidos, turnos(red, cfg, len(elegidos))):

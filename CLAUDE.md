@@ -19,7 +19,7 @@ El primer piloto (`videos/01_por_que_truena/descartado_v1/`) fue rechazado. No t
 
 ## Dónde está cada cosa
 - `sistema/`: **lo vigente**. Todo video nuevo se hace acá: `sistema/RUTINA.md` dice los pasos y `sistema/LEEME.md` explica las piezas. Estilo «lámina viva», voz Iapetus en español neutro de «tú», gancho que nunca da la respuesta. Un video no está terminado hasta que `python3 -m canal aprobar` lo acepta. Si se toca el código, correr `python3 -m pytest -q pruebas` desde `sistema/`.
-- Publicar está apagado (`permiso.modo` en `sistema/config.json`): lo cambia sólo la persona.
+- Publicar está habilitado de forma permanente por la persona (2026-12-31): `permiso.modo` en `sistema/config.json`. Para frenar, `"pausado": true`. Sólo lo cambia la persona.
 - `neo/LEEME.md`: cómo instalar, animar y renderizar a NEO.
 - `logo/logo.py`: genera todas las versiones del logo.
 - `videos/NN_nombre/`: una carpeta por video. Las versiones rechazadas van en `descartado_vN/`.

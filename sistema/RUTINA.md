@@ -14,6 +14,7 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 | `crear` | `python3 -m canal nuevo N nombre --tema ID` y seguir con «Hacer un video». |
 | `terminar` | Seguir el video desde el paso donde quedó. |
 | `programar` | `python3 -m canal plan` da los pedidos exactos. Si falta el archivo: subirlo con `upload_asset(url)`, esperar a que esté listo y `anotar N --asset ID`. Enviar cada pedido **tal cual** con `create_post` y enseguida `anotar N --red RED --id ID --fecha FECHA`. |
+| YouTube | Está en `redes_en_espera`: Buffer gratis no lo publica solo (error 400 del 31/12/2026). Va por vidIQ cuando la persona conecte el canal «En Escala». Mirarlo gratis con `vidiq_social_account_list`. **TinoBlox figura ahí y es de otro proyecto: jamás usarlo.** |
 | `esperar_permiso` | Nada. No insistir: la persona ya sabe. |
 | `avisar` | Contarle a la persona, en una línea, qué red falló y cómo se arregla. |
 

@@ -36,6 +36,6 @@ def hoy(cfg=None):
     if any(B.values()):
         if cfg["permiso"]["modo"] == "apagado":
             T.append(dict(hacer="esperar_permiso", por="hay videos listos y la publicación está apagada", reserva=B))
-        else:
+        elif any(B[r] and sum(v.get("redes", {}).get(r, {}).get("estado") in ("borrador", "programado") for v in D.leer("videos.json", {}).values()) < cfg["buffer"]["maximo_en_cola"] for r in publicar.activas(cfg)):
             T.append(dict(hacer="programar", por="hay videos aprobados sin fecha", reserva=B))
     return T or [dict(hacer="nada", por="todo al día")]
