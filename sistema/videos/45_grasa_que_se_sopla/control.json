@@ -1,0 +1,218 @@
+{
+ "huella": "f2b4140e2b525a826622473a3576c5f42165d27411155a861293fe881bdecbeb",
+ "cuando": "2026-12-31T10:37:29+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "5: Bajaste diez kilos de grasa."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "Bajaste diez kilos de grasa."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "67%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "44%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "18 de 32"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (largo: 36 a 62 s)",
+   "dato": "61 s estimados, 160 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "2"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": "sin citas (video anterior al sistema)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 36 y 62 s",
+   "dato": "56.3 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "56.300000 / 56.333000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "22 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-14.4"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-2.1 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 42"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "16.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "160 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 86% (la voz sola, 89%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "17 planos, 3.3 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "6.3 s en el 43.5"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Una panza enorme que se desinfla y MENOS 10 KG: sorprende y plantea la pregunta."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "Opciones A, B y C con reloj, los médicos que fallan, la bolita de grasa y las nubes que salen por la boca. Clara."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré los cuadros del mp4 final. El rótulo MÁS DE LA MITAD FALLÓ tocaba los bordes y ahora entra; solo en el rebote de entrada roza el costado un instante."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "8,4 y 1,6 kilos, y más de la mitad de los profesionales, están en la nota de la UNSW. La lechuga se dice como posibilidad."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "A quien esté a dieta: el cierre pide preguntárselo a alguien sin contarle el final."
+  }
+ }
+}

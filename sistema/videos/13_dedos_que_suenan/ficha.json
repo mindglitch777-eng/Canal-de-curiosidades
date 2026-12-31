@@ -1,0 +1,24 @@
+{
+ "numero": 13,
+ "nombre": "dedos_que_suenan",
+ "titulo": "Haz sonar un dedo",
+ "motor": "reto",
+ "formato": "largo",
+ "destinatario": "el que hace crac al lado tuyo",
+ "respuesta": "Nada. Las dos estaban iguales.",
+ "giro": "Pero ahora, lo que te preocupa.",
+ "heredado": true,
+ "fuentes": [
+  "https://www.scientificamerican.com/article/crack-research",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+  "https://www.jabfm.org/content/24/2/169"
+ ],
+ "notas": "- Donald Unger se hizo sonar una mano por lo menos dos veces por día durante 50 años (unas 36.500 veces), sin artritis en ninguna: https://www.scientificamerican.com/article/crack-research\n- La burbuja vista con resonancia magnética y los 20 minutos: https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549\n- El otro estudio, con 215 personas, sin relación con la artrosis de mano: https://www.jabfm.org/content/24/2/169\n- Matiz: \"artritis\" es la palabra de todos los días; lo que se estudió es la artrosis. A algunas personas el dedo les vuelve a sonar antes.\n- Si duele o se hincha, al médico: el video lo dice.",
+ "textos": {
+  "youtube_titulo": "Haz sonar un DEDO. No fue un hueso 😳 #shorts",
+  "youtube_descripcion": "¿Te vas a arruinar las manos? Un médico se hizo sonar una sola mano durante 50 años para saberlo. ¿Cuántos dedos te sonaron? #reto #curiosidades #cuerpohumano",
+  "tiktok": "Hazlo con el mismo dedo dos veces 👀 Mándaselo al que hace crac al lado tuyo #reto #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "¿Te vas a arruinar las manos? Un médico se hizo sonar una sola mano durante 50 años para saberlo. ¿Cuántos dedos te sonaron? #reto #curiosidades #cuerpohumano",
+  "comentario": "¿Cuántos dedos te sonaron? 👇"
+ }
+}

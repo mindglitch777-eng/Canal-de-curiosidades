@@ -1,0 +1,218 @@
+{
+ "huella": "8e9990435f1821ea5ea2de30bd9eb0153975eadf08f914b8e0ba7704d0529007",
+ "cuando": "2026-12-31T10:38:48+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "12: Tus ojos se van a mover… y no vas a poder verlo."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "Tus ojos se van a mover… y no vas a poder verlo."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "54%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "49%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "18 de 30"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (largo: 36 a 62 s)",
+   "dato": "63 s estimados, 148 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "4"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": "sin citas (video anterior al sistema)"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": "Te lo hace más de cien mil veces por día. / Junta todos esos pedacitos… y cada día te pierdes más o menos una película entera. / Y nunca te avisó."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 36 y 62 s",
+   "dato": "52.6 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "52.566667 / 52.565000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "21 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-14.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-2.3 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 50"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "28.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "148 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 91% (la voz sola, 86%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "19 planos, 2.8 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "5.4 s en el 28.8"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Un ojo enorme que salta de lado a lado y la pregunta LO VES: se entiende que hay que mirar."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "Espejo, un ojo y el otro, reloj de quince segundos, película cortada y celular grabando. Se sigue por los rótulos."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré 40 cuadros del mp4 final. El texto de la pantalla de cine ahora entra completo; no vi superposiciones con el reloj."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "Lo de la película por día es una cuenta nuestra y por eso dice más o menos. La supresión no es total y dice casi apaga."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "A quien esté al lado: hace falta otra persona que vea saltar los ojos."
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"pausa": {"¿Escuchaste eso?": 1.1, "No suena, ¿verdad?": 1.4}, "fx": [["¿Escuchaste eso?", "crac", 0.8, -0.25], ["¡Ahora!", "pop", 0.15], ["No fue un hueso", "mal", 0.2], ["Ese es el crac", "crac", 0.7], ["¿Te va a dar", "boom", 0.3], ["Todos los días", "crac", 0.4], ["Más de treinta", "crac", 0.5], ["Nada. Las dos", "bien", 0.2], ["al que hace crac", "crac", 0.5, 0.4]]}

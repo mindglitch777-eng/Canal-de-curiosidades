@@ -1,0 +1,23 @@
+{
+ "numero": 45,
+ "nombre": "grasa_que_se_sopla",
+ "titulo": "¿Por dónde sale la grasa?",
+ "motor": "te_pasa",
+ "formato": "largo",
+ "destinatario": "alguien que esté bajando de peso",
+ "respuesta": "La soplaste.",
+ "giro": "Sigue a esta bolita de grasa.",
+ "heredado": true,
+ "fuentes": [
+  "https://www.unsw.edu.au/newsroom/news/2014/12/when-we-lose-weight--where-does-the-fat-go--",
+  "https://pubmed.ncbi.nlm.nih.gov/25516540/"
+ ],
+ "notas": "- De 10 kg de grasa, 8,4 kg salen como dióxido de carbono por los pulmones y 1,6 kg como agua; más de la mitad de 150 médicos, nutricionistas y entrenadores falló; respirar de más solo marea: https://www.unsw.edu.au/newsroom/news/2014/12/when-we-lose-weight--where-does-the-fat-go-- (Meerman y Brown, BMJ, 2014)\n- Las plantas toman dióxido de carbono del aire para crecer (fotosíntesis). \"Hoy puede ser una lechuga\" es una posibilidad, no algo que se pueda rastrear.\n- Simplificaciones: diez kilos de grasa pura; la grasa se rompe en las células, no en la sangre; parte del oxígeno del gas viene de la propia grasa.",
+ "textos": {
+  "youtube_titulo": "Bajaste 10 kilos. ¿Por dónde SALIÓ la grasa? 🤯 #shorts",
+  "youtube_descripcion": "Tienes cinco segundos: ¿sudor, baño o la quemaste? Más de la mitad de los profesionales consultados falló. Pregúntaselo a alguien sin mostrarle el final. #curiosidades #cuerpohumano #ciencia",
+  "tiktok": "A, B o C 🤯 Tienes 5 segundos. Pregúntaselo a alguien sin mostrarle el final #quiz #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "Tienes cinco segundos: ¿sudor, baño o la quemaste? Más de la mitad de los profesionales consultados falló. Pregúntaselo a alguien sin mostrarle el final. #curiosidades #cuerpohumano #ciencia",
+  "comentario": "¿A, B o C? Di la verdad: ¿fallaste? 👇"
+ }
+}
