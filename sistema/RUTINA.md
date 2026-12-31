@@ -9,6 +9,7 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 |---|---|
 | `medir` | Buffer `list_posts` (first 100, includeMetrics, la organización de `config.json`). Guardar la respuesta en un archivo y `python3 -m canal medir archivo`. |
 | `investigar` | HasData, reels de las cuentas indicadas, **de a una** (en paralelo devuelve error 429). `python3 -m canal investigar archivos...` |
+| virales por vidIQ | Desde el 1/1/2027 y mientras HasData no tenga créditos (vuelve el 24/1): reclamar los 20 gratis del día con `vidiq_daily_credits_claim` y mirar hasta 4 cuentas de `config.json` con `vidiq_ig_profile_reels` (5 créditos cada una), rotando. La primera vez, ver qué campos devuelve y pasarlos al formato que lee `investigar` (`id`, `ownerUsername`, `url`, `timestamp`, `playsCount`, `likesCount`, `commentsCount`, `videoDuration`, `caption`), con una prueba. Nunca gastar créditos pagos. |
 | `temas` | Buscar temas con lo que está funcionando (`python3 -m canal informe`), cada uno con 2 fuentes abiertas de verdad. `python3 -m canal tema tema.json` |
 | `secuela` | Un tema nuevo con el mismo motor y otra situación, con `"viene_de": "<publicacion>"`. No es repetir el video. |
 | `crear` | `python3 -m canal nuevo N nombre --tema ID` y seguir con «Hacer un video». |
