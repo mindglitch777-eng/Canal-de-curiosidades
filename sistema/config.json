@@ -10,6 +10,7 @@
  "banco_minimo": 5,
  "videos_nuevos_por_semana": 4,
  "investigar_cada_dias": 3,
+ "investigar_desde": "2027-01-24",
  "cuentas": ["curioxfy", "micocodiceee", "entre_dientes_ec", "foodfactsclub", "curiosidadesmedicas7", "duocare.es", "rookstudio.mx", "neuronvisuals", "zackdfilms", "charles.zhengg"],
  "palabras_para_descubrir": ["curiosidades del cuerpo humano", "retos cerebro", "datos curiosos comida"],
  "duracion": {"corto": [20, 36], "largo": [36, 62]},

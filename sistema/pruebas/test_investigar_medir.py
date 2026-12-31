@@ -103,3 +103,13 @@ def test_ganador_pide_secuela_una_sola_vez(canal, tmp_path):
     assert any(t["hacer"] == "secuela" for t in tareas.hoy())
     temas.agregar(dict(T, viene_de="a"))
     assert not any(t["hacer"] == "secuela" for t in tareas.hoy())
+
+
+def test_los_anuncios_no_cuentan_y_la_espera_de_creditos_se_respeta(canal):
+    base = {str(i): dict(cuenta="ana", url="u", fecha="2026-12-01T00:00:00Z", vistas=1000, segundos=30, texto="", motor="dato", visto="2027-01-10T00:00:00Z") for i in range(6)}
+    base["pago"] = dict(base["0"], vistas=9_000_000, anuncio=True)
+    assert "pago" not in {r["id"] for r in investigar.analizar(base)}
+    from canal import tareas
+    assert any(t["hacer"] == "investigar" for t in tareas.hoy())
+    canal.cfg_prueba(investigar_desde="2027-01-24")
+    assert not any(t["hacer"] == "investigar" for t in tareas.hoy())

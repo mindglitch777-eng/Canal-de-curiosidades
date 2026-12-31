@@ -14,7 +14,7 @@ def hoy(cfg=None):
     for r in base.values():
         visto[r["cuenta"]] = max(visto.get(r["cuenta"], ""), r["visto"])
     atras = [c for c in cfg["cuentas"] if c not in visto or ahora - D.fecha(visto[c]) > dt.timedelta(days=cfg["investigar_cada_dias"] * 2)]
-    if atras:
+    if atras and D.local(ahora).date().isoformat() >= cfg.get("investigar_desde", ""):
         T.append(dict(hacer="investigar", por="cuentas sin mirar hace rato", cuentas=atras[:4]))
     err = [k for k, p in D.leer("publicaciones.json", {}).items() if p.get("error") and not p.get("avisado")]
     if err:

@@ -38,7 +38,7 @@ def importar(archivo):
         texto = re.sub(r"\s+", " ", r.get("caption") or "").strip()[:500]
         base[r["id"]] = dict(cuenta=r["ownerUsername"], url=r["url"], fecha=r["timestamp"], vistas=r["playsCount"],
                              me_gusta=max(0, r.get("likesCount") or 0), comentarios=r.get("commentsCount") or 0,
-                             segundos=round(r.get("videoDuration") or 0), texto=texto, motor=motor(texto), visto=visto)
+                             segundos=round(r.get("videoDuration") or 0), texto=texto, motor=motor(texto), visto=visto, anuncio=bool(r.get("promo")))
     D.guardar("virales.json", base)
     return dict(cuenta=reels[0]["ownerUsername"] if reels else None, leidos=len(reels), nuevos=nuevos)
 
@@ -48,6 +48,8 @@ def analizar(base=None):
     base = D.leer("virales.json", {}) if base is None else base
     grupos, salida = {}, []
     for i, r in base.items():
+        if r.get("anuncio"):      # vistas pagadas: no enseñan qué gusta
+            continue
         dias = (D.fecha(r["visto"]) - D.fecha(r["fecha"])).total_seconds() / 86400
         grupos.setdefault(r["cuenta"], []).append(dict(r, id=i, maduro=dias >= MADURO_DIAS))
     for rs in grupos.values():
