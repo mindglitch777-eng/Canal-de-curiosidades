@@ -31,7 +31,7 @@ investigar ─► temas con puntaje ─► guion ─► voz ─► dibujo ─►
 - Un video sólo se aprueba con todas las pruebas en verde y las cinco respuestas del jurado. La aprobación queda atada a la huella del archivo: si cambia un byte, se pierde.
 - El plan no sale si está en pausa, si no hay permiso o si no se leyó Buffer en las últimas 3 horas.
 - Una corrida cortada a la mitad no duplica: al volver a leer Buffer reconoce lo que ya se envió.
-- Una publicación por día y por red, y como mucho 3 en cola: lo que se aprende cambia rápido el orden, y la corrida diaria la rellena (el plan gratis admite 10).
+- Instagram, tres por día (12:00, 18:00 y 21:30); TikTok, una (20:00). La cola cubre tres días y nunca pasa de 10 por red, el tope del plan gratis.
 
 ## Pruebas
 

@@ -8,7 +8,7 @@ sys.path.insert(0, str(R))
 @pytest.fixture
 def canal(tmp_path, monkeypatch):
     """Sistema con datos vacíos, reloj fijo y permiso total: nada toca los datos reales."""
-    cfg = json.loads((R / "config.json").read_text(encoding="utf-8")); cfg["permiso"] = dict(modo="todo", tanda=[]); cfg["redes_en_espera"] = []; cfg["investigar_desde"] = ""
+    cfg = json.loads((R / "config.json").read_text(encoding="utf-8")); cfg["permiso"] = dict(modo="todo", tanda=[]); cfg["redes_en_espera"] = []; cfg["investigar_desde"] = ""; cfg["buffer"]["dias_en_cola"] = 99; cfg["horarios"] = dict(youtube=["20:00"], tiktok=["20:00"], instagram=["21:30"]); cfg.update(banco_minimo=5, videos_nuevos_por_semana=4)
     f = tmp_path / "config.json"; f.write_text(json.dumps(cfg), encoding="utf-8")
     monkeypatch.setenv("CANAL_DATOS", str(tmp_path / "datos")); monkeypatch.setenv("CANAL_CONFIG", str(f)); monkeypatch.setenv("CANAL_AHORA", "2027-01-10T12:00:00+00:00")
     from canal import datos

@@ -3,7 +3,7 @@
 La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día, sin releer lo que no cambió.
 
 1. **Preparar.** En la rama de trabajo, traer lo último de git y correr `bash sistema/preparar.sh`. Después, `cd sistema && python3 -m canal hoy`.
-2. **Hacer lo que dice `hoy`, en orden**, y volver a correrlo hasta que diga `nada`, `esperar_permiso`, o que lo que queda no entra en esta corrida. Como mucho **un video nuevo por corrida**.
+2. **Hacer lo que dice `hoy`, en orden**, y volver a correrlo hasta que diga `nada`, `esperar_permiso`, o que lo que queda no entra en esta corrida. Como mucho **dos videos nuevos por corrida**, y el segundo sólo si pasa el mismo control.
 
 | Tarea | Qué hacer |
 |---|---|

@@ -77,6 +77,16 @@ def test_red_en_espera_no_recibe_pedidos(canal):
     assert {p["red"] for p in publicar.plan()} == {"tiktok", "instagram"}
 
 
+def test_tres_por_dia_en_instagram_sin_pisar_lo_ya_publicado(canal):
+    canal.cfg_prueba(horarios=dict(youtube=["20:00"], tiktok=["20:00"], instagram=["12:00", "18:00", "21:30"]), buffer=dict(canal.config()["buffer"], dias_en_cola=2, maximo_en_cola=10))
+    listo(canal, 9); vs = canal.leer("videos.json", {})
+    vs["1"]["redes"]["instagram"] = dict(id="a", estado="publicado", fecha="2027-01-10T14:40:00Z")      # 11:40, a mano
+    canal.guardar("videos.json", vs); P = publicar.plan()
+    c = [p["cuando"][:16] for p in P if p["red"] == "instagram"]
+    assert c == ["2027-01-10T18:00", "2027-01-10T21:30", "2027-01-11T12:00", "2027-01-11T18:00", "2027-01-11T21:30", "2027-01-12T12:00"]
+    assert len([p for p in P if p["red"] == "tiktok"]) == 2
+
+
 def test_corte_a_mitad_no_duplica(canal, tmp_path):
     """Se envió a Buffer pero la corrida murió antes de anotarlo: al releer Buffer, lo reconoce por el texto."""
     listo(canal, 2); p = next(x for x in publicar.plan() if x["red"] == "instagram")

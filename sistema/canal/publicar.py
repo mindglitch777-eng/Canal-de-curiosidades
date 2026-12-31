@@ -1,7 +1,7 @@
 """Calendario y pedidos para Buffer. Este archivo nunca publica: arma el pedido exacto y Claude lo envía.
 
 Frenos: permiso de la persona, control de calidad atado a la huella del archivo, solo los tres canales
-propios, uno por día y por red, tope de cola, y nada se repite aunque una corrida se corte a la mitad.
+propios, los horarios de cada red, tope de cola, y nada se repite aunque una corrida se corte a la mitad.
 """
 import datetime as dt, subprocess, urllib.request
 from zoneinfo import ZoneInfo
@@ -59,20 +59,26 @@ def banco(red):
 
 
 def turnos(red, cfg, n):
-    """Próximos n horarios libres, en hora argentina."""
-    z, ahora = ZoneInfo(cfg["zona"]), D.ahora()
-    ocupados = {}
-    for v in D.leer("videos.json", {}).values():
-        p = v.get("redes", {}).get(red)
-        if p and p.get("fecha") and p["estado"] in VIVO:
-            d = D.fecha(p["fecha"]).astimezone(z).date(); ocupados[d] = ocupados.get(d, 0) + 1
-    h, m = map(int, cfg["horarios"][red].split(":")); d = ahora.astimezone(z).date(); r = []
+    """Próximos n horarios libres, en hora argentina. Cada red tiene sus horarios del día en config.json."""
+    z, ahora, horas = ZoneInfo(cfg["zona"]), D.ahora(), cfg["horarios"][red]
+    puestas = [D.fecha(p["fecha"]).astimezone(z) for v in D.leer("videos.json", {}).values()
+               for p in [v.get("redes", {}).get(red)] if p and p.get("fecha") and p["estado"] in VIVO]
+    d = ahora.astimezone(z).date(); r = []
     while len(r) < n:
-        t = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=z)
-        if t > ahora + dt.timedelta(hours=1) and ocupados.get(d, 0) < cfg["por_dia"]:
-            r.append(t)
+        hoy = sum(t.date() == d for t in puestas)
+        for h, m in (map(int, x.split(":")) for x in horas):
+            t = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=z)
+            if len(r) < n and hoy < len(horas) and t > ahora + dt.timedelta(hours=1) and all(abs(t - x) >= dt.timedelta(minutes=90) for x in puestas):
+                r.append(t); hoy += 1
         d += dt.timedelta(days=1)
     return r
+
+
+def lugar(red, cfg, vs=None):
+    """Cuántos más entran en la cola: unos días por delante, sin pasar el tope de Buffer."""
+    vs = D.leer("videos.json", {}) if vs is None else vs
+    cola = sum(v.get("redes", {}).get(red, {}).get("estado") in ("borrador", "programado") for v in vs.values())
+    return max(0, min(cfg["buffer"]["maximo_en_cola"], cfg["buffer"]["dias_en_cola"] * len(cfg["horarios"][red])) - cola)
 
 
 def pedido(v, red, cuando, cfg):
@@ -97,8 +103,7 @@ def plan(cfg=None):
         raise Freno("primero hay que leer Buffer (importar list_posts), para no repetir publicaciones")
     r, vs = [], D.leer("videos.json", {})
     for red in activas(cfg):
-        cola = sum(1 for v in vs.values() if v.get("redes", {}).get(red, {}).get("estado") in ("borrador", "programado"))
-        elegidos = [v for v in banco(red) if permitido(v["numero"], cfg)][:max(0, cfg["buffer"]["maximo_en_cola"] - cola)]
+        elegidos = [v for v in banco(red) if permitido(v["numero"], cfg)][:lugar(red, cfg, vs)]
         for v, t in zip(elegidos, turnos(red, cfg, len(elegidos))):
             r.append(dict(numero=v["numero"], red=red, titulo=v["titulo"], cuando=t.isoformat(timespec="minutes"), falta="subir el archivo a Buffer" if not v.get("asset") else None, url=v.get("url"), pedido=pedido(v, red, t, cfg)))
     return r
