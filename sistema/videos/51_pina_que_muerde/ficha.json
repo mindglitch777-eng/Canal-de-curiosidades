@@ -1,0 +1,69 @@
+{
+ "numero": 51,
+ "nombre": "pina_que_muerde",
+ "titulo": "La piña te está comiendo a ti",
+ "motor": "asco",
+ "formato": "corto",
+ "destinatario": "alguien que come piña todas las mañanas",
+ "respuesta": "La piña te lo puede ir deshaciendo mientras masticas.",
+ "giro": "Y por los huecos entra el ácido.",
+ "fuentes": [
+  "https://livescience.com/why-pineapple-makes-mouth-tingle",
+  "https://www.mcgill.ca/oss/node/9520"
+ ],
+ "afirmaciones": [
+  {
+   "dice": "Tu boca tiene un escudo: una baba que la protege.",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "some of the mucous in our saliva that protects the lining of the oral cavity"
+  },
+  {
+   "dice": "una enzima que corta proteínas",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "bromelain, a mixture of proteolytic enzymes, meaning they break down proteins"
+  },
+  {
+   "dice": "Adivina de qué está hecho tu escudo.",
+   "fuente": "https://livescience.com/why-pineapple-makes-mouth-tingle",
+   "cita": "the mucin proteins that make up the protective mucosal layer in your mouth"
+  },
+  {
+   "dice": "La piña te lo puede ir deshaciendo mientras masticas.",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "it can break down some of the mucous in our saliva"
+  },
+  {
+   "dice": "Y por los huecos entra el ácido. Ahí pica.",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "the acidic pH of pineapple juice can cause an unpleasant prickle"
+  },
+  {
+   "dice": "el calor rompe las tijeras",
+   "fuente": "https://livescience.com/why-pineapple-makes-mouth-tingle",
+   "cita": "heat deactivates enzymes"
+  },
+  {
+   "dice": "La de lata ya viene desarmada.",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "Canned pineapples are fine, the heat treatment the fruit undergoes destroys enzymes"
+  },
+  {
+   "dice": "tu boca se repara rápido",
+   "fuente": "https://livescience.com/why-pineapple-makes-mouth-tingle",
+   "cita": "your mouth quickly begins to replace any of the cells damaged by bromelain"
+  },
+  {
+   "dice": "Cuando muerdes piña, la piña te muerde a ti.",
+   "fuente": "https://www.mcgill.ca/oss/node/9520",
+   "cita": "it can break down some of the mucous in our saliva that protects the lining of the oral cavity"
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "La piña te MUERDE a ti 🍍 #shorts",
+  "youtube_descripcion": "Ese picor en la lengua tiene culpable: una enzima de la piña. Se apaga con calor. Ojo: si se te hincha la boca o te cuesta respirar, no es esto, puede ser alergia y hay que pedir ayuda médica. #curiosidades #piña #cuerpohumano",
+  "tiktok": "Tú la muerdes y ella te muerde a ti 🍍 Mándaselo a quien desayuna piña todos los días #curiosidades #piña #cuerpohumano #sabiasque",
+  "instagram": "Ahora ya sabes quién muerde a quién 🍍 Mándaselo a quien desayuna piña todos los días. Si se te hincha la boca o te cuesta respirar, eso no es esto: puede ser alergia. #curiosidades #piña #cuerpohumano #comida",
+  "comentario": "¿A ti también te pica la lengua con la piña? 👇"
+ },
+ "notas": "LiveScience presenta a la bromelina como causa probable, por eso 'puede'. Aviso de alergia en los textos."
+}

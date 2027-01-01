@@ -1,0 +1,233 @@
+{
+ "huella": "b321121eecc21b1893ce81aa97673f11d6042ed2297b02a7fe63a1c7de75248b",
+ "cuando": "2027-01-01T18:54:05+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "9: Cuando muerdes piña, la piña te muerde a ti."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "Cuando muerdes piña, la piña te muerde a ti."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": "piña"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "48%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "57%"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "indicio: la respuesta llega entre el 55 % y el 80 %",
+   "dato": "48%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "indicio: después de la respuesta aparece algo peor o más raro",
+   "dato": "respuesta 48%, giro 57%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "indicio: el cierre pide mandárselo a alguien",
+   "dato": "Mándaselo a quien desayuna piña todos los días."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "9 de 15"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (corto: 20 a 36 s)",
+   "dato": "34 s estimados, 94 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "2"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": ""
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": "Mándaselo a quien desayuna piña todos los días."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 20 y 36 s",
+   "dato": "31.7 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "31.700000 / 31.733000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "14 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-14.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-2.1 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 38"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "19.6"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "94 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 85% (la voz sola, 84%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "11 planos, 2.9 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "4.3 s en el 8.3"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Segundo 0: una piña furiosa con dientes entra en una boca gigante abierta. Raro y claro sin sonido."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "La piña muerde, rodajas atacan la lengua, baba que protege, tijeras cortan cuentas, aparecen huecos, entra ácido, la sartén rompe las tijeras, la baba se repara."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré los 40 cuadros y el 0, 2,4, 17 y 24,3 en grande. Nada cortado ni ilegible; las hojas quedan detrás del subtítulo, que se lee."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "Las fuentes dicen que la bromelina puede romper parte del moco y que el calor la apaga: el guion dice 'puede'. 'Te muerde' es metáfora. Los huecos son un esquema. El aviso de alergia va en los textos."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "A quien desayuna piña todos los días, porque seguro sintió el picor y no sabe por qué."
+  }
+ }
+}

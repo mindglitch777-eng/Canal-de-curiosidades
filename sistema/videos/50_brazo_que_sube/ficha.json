@@ -1,0 +1,54 @@
+{
+ "numero": 50,
+ "nombre": "brazo_que_sube",
+ "titulo": "Tu brazo va a subir solo",
+ "motor": "reto",
+ "formato": "largo",
+ "destinatario": "el amigo que está al lado tuyo ahora",
+ "respuesta": "Tu músculo no se enteró y sigue.",
+ "giro": "Una teoría: nadie le avisa a tu cerebro.",
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517064/"
+ ],
+ "afirmaciones": [
+  {
+   "dice": "Treinta segundos, con todas tus fuerzas.",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+   "cita": "if one pushes hard outward against a fixed surface with the back of the hand for approximately 30 s and then ceases"
+  },
+  {
+   "dice": "Tu músculo no se enteró y sigue.",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+   "cita": "accompanied by a feeling that the movement is involuntary and the arm lighter than usual"
+  },
+  {
+   "dice": "Y lo sientes liviano",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+   "cita": "the arm lighter than usual"
+  },
+  {
+   "dice": "como si lo levantara un fantasma",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517064/",
+   "cita": "lighter than normal"
+  },
+  {
+   "dice": "Una teoría: nadie le avisa a tu cerebro.",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+   "cita": "feels involuntary due to a lack of an efference copy"
+  },
+  {
+   "dice": "Les pasa a tres de cada cuatro.",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926",
+   "cita": "the Kohnstamm phenomenon is reported in about 75% of healthy participants"
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "Tu brazo va a SUBIR SOLO 👻 #shorts",
+  "youtube_descripcion": "Empuja una pared 30 segundos con el dorso de la mano, suelta y no hagas nada. Se llama fenómeno de Kohnstamm y les pasa a unas tres de cada cuatro personas. Si te duele el hombro o la mano, no lo hagas. ¿Te subió? #reto #curiosidades #cuerpohumano",
+  "tiktok": "Treinta segundos contra la pared y tu brazo deja de obedecerte 👻 Mándaselo a quien no te cree #reto #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "Hazlo ahora, contra la pared que tengas más cerca 👻 Y mándaselo a quien no te cree. Si te duele el hombro, mejor mira cómo lo hace otro. #reto #curiosidades #cuerpohumano #cerebro",
+  "comentario": "¿Te subió solo o eres el uno de cada cuatro? 👇"
+ },
+ "notas": "El estudio explica una contracción involuntaria que sigue después de empujar. La falta de aviso al cerebro es una hipótesis y el guion lo dice ('una teoría'). La cuenta es de 30 s reales."
+}
