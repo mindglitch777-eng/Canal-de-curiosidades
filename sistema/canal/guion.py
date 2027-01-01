@@ -10,6 +10,7 @@ VOSEO = r"\b(vos|sos|tenés|podés|querés|sabés|hacés|sentís|ponés|movés|m
 PLANTILLA = r"sab[íi]as que|hola|bienvenid|en este video|hoy te|hoy vamos|no vas a creer|datos? curios"
 TIBIAS = r"muchas veces|generalmente|algunos expertos|seg[úu]n estudios|resulta que|curiosamente|es importante|cabe destacar|b[áa]sicamente"
 RELLENO = r"suscr[íi]b|dale like|s[íi]gueme para"
+COMPARTE = r"\b(env[íi]a\w*|m[áa]nda\w*|comparte\w*|etiqueta\w*|preg[úu]nta\w*selo|hazle|mu[ée]stra\w*)\b"
 CAMPOS = ["numero", "nombre", "titulo", "motor", "formato", "destinatario", "respuesta", "giro", "fuentes", "afirmaciones", "textos"]
 TEXTOS = {"youtube_titulo": 100, "youtube_descripcion": 4500, "tiktok": 2200, "instagram": 2200, "comentario": 500}
 
@@ -51,6 +52,11 @@ def revisar(carpeta, cfg=None):
     r, g = donde(f["respuesta"]), donde(f["giro"])
     p("falla", "la respuesta está textual en el guion y no llega temprano", r is not None and r >= (.3 if f["motor"] == "reto" else .4), "no aparece" if r is None else f"{r:.0%}")
     p("falla", "hay un segundo gancho entre el 30 % y el 85 %", g is not None and .3 <= g <= .85, "no aparece" if g is None else f"{g:.0%}")
+    # Indicios de un solo par de reels de una cuenta (36,2 M contra 21 mil): avisan, no frenan.
+    if r is not None and g is not None:
+        p("aviso", "indicio: la respuesta llega entre el 55 % y el 80 %", .55 <= r <= .8, f"{r:.0%}")
+        p("aviso", "indicio: después de la respuesta aparece algo peor o más raro", g > r, f"respuesta {r:.0%}, giro {g:.0%}")
+    p("aviso", "indicio: el cierre pide mandárselo a alguien", re.search(COMPARTE, " ".join(F[-3:]).lower()), F[-1])
     con = sum(bool(re.search(TU, x.lower()) or re.search(ORDENES, x.lower())) for x in F)
     p("falla", "quien mira está en 1 de cada 3 frases o más", con / len(F) >= .35, f"{con} de {len(F)}")
     largo = max(F, key=lambda x: len(palabras(x)))

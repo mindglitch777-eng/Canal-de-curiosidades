@@ -72,3 +72,12 @@ def test_textos_largos_y_tema_repetido(bueno, canal):
 def test_los_videos_heredados_siguen_pasando(canal):
     for c in sorted(V.iterdir()):
         assert fallas(c) == [], c.name
+
+
+def test_los_indicios_avisan_pero_no_frenan(bueno):
+    def avisos(): return {x["prueba"] for x in guion.revisar(bueno) if x["nivel"] == "aviso" and x["prueba"].startswith("indicio")}
+    antes = avisos(); assert any("después de la respuesta" in a for a in antes) and any("mandárselo" in a for a in antes)
+    cambiar(bueno, "Cuéntame qué hizo tu pie.", "Envíaselo a quien dice que controla su cuerpo.")
+    assert not any("mandárselo" in a for a in avisos())
+    ficha(bueno, giro="Ahora hazlo con la mano izquierda.")
+    assert not any("después de la respuesta" in a for a in avisos()) and not fallas(bueno)

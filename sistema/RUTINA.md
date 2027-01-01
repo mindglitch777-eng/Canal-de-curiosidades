@@ -24,9 +24,9 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 
 ## Hacer un video
 
-1. **Guion.** Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA.
+1. **Guion.** Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. Los avisos «indicio» salen de un solo par de reels: cumplirlos cuando no fuercen el tema.
 2. **Voz.** Sale sola con la clave en `GEMINI_API_KEY`, sólo para ese comando. Nunca escribirla en un archivo. Si se agotó el cupo del día, dejarlo para la próxima corrida.
-3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla. Piezas en `motor/`.
+3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla, y mejor un acto que un estado (arrancar la cana, no alguien ya dormido). Piezas en `motor/`.
 4. **Mirar.** `python3 -m canal hoja N` y **abrir la imagen**. Arreglar lo que se vea mal y repetir.
 5. **Exportar** con `python3 -m canal exportar N` y **controlar** con `python3 -m canal control N`.
 6. **Jurado.** `python3 -m canal mirar N`, abrir la imagen y contestar las cinco preguntas de `canal/control.py` (`JURADO`) en un json: `{"dibujo": {"bien": true, "que_vi": "..."}, ...}`. Escribir lo que se vio, no lo que se esperaba. Si algo no está bien, va `false` y se arregla. `python3 -m canal aprobar N jurado.json`.
