@@ -1,0 +1,218 @@
+{
+ "huella": "42f06da4fd4f4437ce5473aa266bf28aa42da2b6ddd6f91135a98c2ddc7bbcee",
+ "cuando": "2026-12-31T10:19:53+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "4: No puedes hacerte cosquillas."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "No puedes hacerte cosquillas."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "37%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "59%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "17 de 30"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (largo: 36 a 62 s)",
+   "dato": "66 s estimados, 164 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "3"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": "sin citas (video anterior al sistema)"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": "Y lo más raro: nadie sabe con seguridad para qué sirven."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 36 y 62 s",
+   "dato": "59.5 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "59.500000 / 59.533000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "22 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-14.7"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-2.1 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 38"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "15.9"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "164 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 84% (la voz sola, 88%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "22 planos, 2.7 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "4.9 s en el 41.2"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Persona que intenta hacerse cosquillas y el cartel NO PUEDES en rojo; se entiende el desafío sin sonido."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "Pasos numerados en pantalla, cuenta de diez segundos, el policía del cerebelo y el robot. Se sigue por los rótulos."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré 40 cuadros del mp4 final. En el segundo 22 el rótulo ¡PARA! aparece cortado, pero es el barrido entre dos planos y dura menos de un cuarto de segundo."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "El artículo de Blakemore respalda el cerebelo, el robot y los 0,2 segundos. Dice casi nada y casi seguro, porque hay gente que sí se hace cosquillas."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "A la pareja o a un hermano: la prueba final necesita que otra persona te toque la mano."
+  }
+ }
+}

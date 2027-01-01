@@ -1,0 +1,218 @@
+{
+ "huella": "7eac35c8394bb02ecf7920728666e84caf97b6c9ba4ae33f90b6556101312c56",
+ "cuando": "2026-12-31T10:18:05+00:00",
+ "pruebas": [
+  {
+   "nivel": "bien",
+   "prueba": "la ficha está completa",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "gancho de 14 palabras o menos",
+   "dato": "4: Te tragaste un chicle."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho le habla a quien mira",
+   "dato": "Te tragaste un chicle."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin arranque de plantilla",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el gancho no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la respuesta está textual en el guion y no llega temprano",
+   "dato": "73%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "hay un segundo gancho entre el 30 % y el 85 %",
+   "dato": "55%"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "quien mira está en 1 de cada 3 frases o más",
+   "dato": "11 de 28"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ninguna frase pasa de 20 palabras",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura lo pedido (largo: 36 a 62 s)",
+   "dato": "63 s estimados, 174 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "español neutro, sin voseo",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin frases tibias ni pedidos de like",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "2 fuentes o más, todas con enlace",
+   "dato": "3"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "cada afirmación está en el guion, con su fuente y la cita que la respalda",
+   "dato": "sin citas (video anterior al sistema)"
+  },
+  {
+   "nivel": "aviso",
+   "prueba": "los números y absolutos tienen respaldo",
+   "dato": "Porque tu intestino nunca deja de empujar. / ¿Qué pasa si te tragas uno todos los días? / Adentro, se pegaron todos. / Todos los días, no."
+  },
+  {
+   "nivel": "bien",
+   "prueba": "textos listos para las tres redes",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el título no regala la respuesta",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "no repite un video hecho",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "1080x1920",
+   "dato": "1080x1920"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "30 cuadros por segundo",
+   "dato": "30/1"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "formato que aceptan las tres redes",
+   "dato": "h264 yuv420p aac"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "dura entre 36 y 62 s",
+   "dato": "58.9 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "imagen y sonido terminan juntos",
+   "dato": "58.866667 / 58.858000"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "pesa menos de 95 MB",
+   "dato": "25 MB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "volumen parejo con el resto (-14 LUFS)",
+   "dato": "-14.5"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el sonido no satura",
+   "dato": "-1.9 dB"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin silencios muertos",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin cuadros negros",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "nada queda congelado más de 1,5 s",
+   "dato": ""
+  },
+  {
+   "nivel": "bien",
+   "prueba": "el primer cuadro tiene contenido",
+   "dato": "contraste 42"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "algo se mueve en el primer segundo",
+   "dato": "17.7"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los subtítulos dicen exactamente el guion",
+   "dato": "174 palabras"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "sin baches en el relato",
+   "dato": "[]"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "la voz se entiende con música y efectos",
+   "dato": "un oído automático reconoce el 99% (la voz sola, 99%)"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "cambia de plano cada 5,5 s o menos en promedio",
+   "dato": "23 planos, 2.6 s"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún plano pasa de 9 s",
+   "dato": "4.6 s en el 47.3"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "ningún rótulo se corta ni queda debajo de los botones",
+   "dato": "{}"
+  },
+  {
+   "nivel": "bien",
+   "prueba": "los rótulos no se enciman",
+   "dato": "{}"
+  }
+ ],
+ "jurado": {
+  "primer_segundo": {
+   "bien": true,
+   "que_vi": "Cara con la boca abierta y un chicle con ojos entrando desde arriba; el subtítulo ya dice Te tragaste un chicle."
+  },
+  "se_entiende_mudo": {
+   "bien": true,
+   "que_vi": "Se sigue sin voz: entra, baja por el tubo, cae en el ácido, lo empuja el intestino, sale; después el niño y la masa de chicles."
+  },
+  "dibujo": {
+   "bien": true,
+   "que_vi": "Miré 40 cuadros del mp4 final. El chicle, el intestino y el médico se leen bien; el rótulo SIEMPRE EMPUJA queda entero. No vi cortes."
+  },
+  "datos": {
+   "bien": true,
+   "que_vi": "Contrasté con Scientific American y el trabajo de Milov: unos días, cinco a siete por día, cuatro años y sacado a mano coinciden. No dice que un chicle sea peligroso."
+  },
+  "lo_mandaria": {
+   "bien": true,
+   "que_vi": "A quien se tragó chicles de chico: el final pregunta cuántos te tragaste y es fácil de responder."
+  }
+ }
+}

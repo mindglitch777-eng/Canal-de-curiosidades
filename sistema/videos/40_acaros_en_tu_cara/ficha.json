@@ -1,0 +1,25 @@
+{
+ "numero": 40,
+ "nombre": "acaros_en_tu_cara",
+ "titulo": "Esta noche algo va a salir de tu cara",
+ "motor": "asco",
+ "formato": "largo",
+ "destinatario": "tu mamá o tu abuela",
+ "respuesta": "Tu mamá.",
+ "giro": "Y cuando la encuentran, vuelven al poro...",
+ "heredado": true,
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9218549",
+  "https://www.reading.ac.uk/news/2022/Research-News/Secret-lives-of-skin-mites-in-our-faces",
+  "https://www.ucsf.edu/news/2019/05/414586/meet-mites-live-your-face",
+  "https://my.clevelandclinic.org/health/diseases/22775-demodex-face-mites"
+ ],
+ "notas": "- Ácaros Demodex: salen de noche, se quedan quietos con la luz, caminan alrededor de 1 cm por hora, pasan sobre todo de madre a hijo y los tiene más del 90 % de la gente: https://pmc.ncbi.nlm.nih.gov/articles/PMC9218549 y https://www.reading.ac.uk/news/2022/Research-News/Secret-lives-of-skin-mites-in-our-faces\n- Lavarse no los elimina: https://www.ucsf.edu/news/2019/05/414586/meet-mites-live-your-face\n- Huevos en el poro: https://my.clevelandclinic.org/health/diseases/22775-demodex-face-mites\n- Matiz: de madre a hijo es la vía principal, no la única. Si hay picazón o granitos que no se van, lo ve un dermatólogo.\n- No usar la palabra \"sexo\" en título, descripción ni etiquetas.",
+ "textos": {
+  "youtube_titulo": "Esta noche algo con 8 patas va a salir de tu CARA 😱 #shorts",
+  "youtube_descripcion": "Viven de cabeza en tus poros y salen cuando apagas la luz. Pero lo peor es quién te los pegó. Etiquétala y dale las gracias. #curiosidades #cuerpohumano #ciencia",
+  "tiktok": "Espera a saber QUIÉN te los pegó 💀 Etiqueta a tu mamá #curiosidades #cuerpohumano #sabiasque #mama",
+  "instagram": "Viven de cabeza en tus poros y salen cuando apagas la luz. Pero lo peor es quién te los pegó. Etiquétala y dale las gracias. #curiosidades #cuerpohumano #ciencia",
+  "comentario": "Etiqueta a la culpable 👇 (y sí, ahora te pica la cara)"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "numero": 49,
+ "nombre": "pie_y_seis",
+ "titulo": "Tu pie derecho te va a traicionar",
+ "motor": "reto",
+ "formato": "corto",
+ "destinatario": "ese amigo que dice que controla su cuerpo",
+ "respuesta": "El seis gira al revés que tu pie.",
+ "giro": "Igual se te escapa.",
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/7162702/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3841043"
+ ],
+ "afirmaciones": [
+  {
+   "dice": "tu cerebro prefiere mover la mano y el pie del mismo lado en la misma dirección",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/7162702/",
+   "cita": "immediately and naturally coupled with the same movements of the foot"
+  },
+  {
+   "dice": "Igual se te escapa.",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3841043",
+   "cita": "at some point the opposite directional movements shift to the more stable and accurate same direction movements"
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "Tu pie derecho te va a TRAICIONAR 🦶 #shorts",
+  "youtube_descripcion": "Gira el pie derecho como un reloj y dibuja un 6 con la mano derecha. ¿Qué hizo tu pie? Cuéntame. #reto #curiosidades #cuerpohumano #cerebro",
+  "tiktok": "Nadie me cree hasta que lo prueba 🦶 Mándaselo al que dice que controla su cuerpo #reto #curiosidades #cuerpohumano #sabiasque",
+  "instagram": "Inténtalo ahora, sentado donde estés 🦶 Y mándaselo a ese amigo que dice que controla su cuerpo. #reto #curiosidades #cuerpohumano #cerebro",
+  "comentario": "¿Qué hizo tu pie: giró al revés, se trabó o te obedeció? 👇"
+ },
+ "notas": "Los estudios midieron subir y bajar mano y pie del mismo lado, no círculos. Por eso el video pregunta '¿Se dio vuelta?' y '¿Te costó menos?' en vez de prometer que le pasa a todos."
+}

@@ -1,0 +1,25 @@
+{
+ "numero": 41,
+ "nombre": "lengua",
+ "titulo": "Te voy a arruinar la lengua",
+ "motor": "reto",
+ "formato": "largo",
+ "destinatario": "alguien a quien le quieras arruinar el día",
+ "respuesta": "Era tu cerebro el que te la escondía.",
+ "giro": "Pero ahora no puedes pensar en otra cosa.",
+ "heredado": true,
+ "fuentes": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5720045",
+  "https://www.scientificamerican.com/article/how-the-brain-tells-apart-important-and-unimportant-sensations",
+  "https://en.wikipedia.org/wiki/Ironic_process_theory",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481724"
+ ],
+ "notas": "- El cerebro deja afuera de la conciencia muchas señales de tacto constantes, y prestarles atención las trae de vuelta: https://pmc.ncbi.nlm.nih.gov/articles/PMC5720045 y https://www.scientificamerican.com/article/how-the-brain-tells-apart-important-and-unimportant-sensations\n- Intentar no pensar en algo puede hacer que vuelva más: https://en.wikipedia.org/wiki/Ironic_process_theory\n- \"Cientos de veces por día\": un estudio clásico midió entre 203 y 1.008 tragadas: https://pmc.ncbi.nlm.nih.gov/articles/PMC8481724\n- Matiz: no hay un estudio sobre este efecto puntual con la lengua; la explicación sale de lo que se sabe de atención y tacto.",
+ "textos": {
+  "youtube_titulo": "Te voy a ARRUINAR la lengua en 3 segundos 👅 #shorts",
+  "youtube_descripcion": "Ahora la sientes, y no sabes dónde ponerla. ¿Aguantaste los 15 segundos sin tragar? Cuéntame la verdad. #curiosidades #cerebro #cuerpohumano",
+  "tiktok": "Quince segundos sin tragar 👅 ¿Aguantas? Mándaselo a alguien para arruinarle el día #reto #curiosidades #cerebro #sabiasque",
+  "instagram": "Ahora la sientes, y no sabes dónde ponerla. ¿Aguantaste los 15 segundos sin tragar? Cuéntame la verdad. #curiosidades #cerebro #cuerpohumano",
+  "comentario": "¿Cuántos segundos aguantaste sin tragar? 👇"
+ }
+}
