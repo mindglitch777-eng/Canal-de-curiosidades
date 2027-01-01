@@ -22,6 +22,8 @@ Los del sistema automático (`sistema/`), en el estilo vigente:
 | **Tu panza no ruge por hambre** (44) | Pasó el control, sin publicar esta versión | [Bajar (24 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/sistema/videos/44_panza_que_ruge/44_panza_que_ruge.mp4) |
 | **¿Por dónde sale la grasa?** (45) | Pasó el control, sin publicar esta versión | [Bajar (22 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/sistema/videos/45_grasa_que_se_sopla/45_grasa_que_se_sopla.mp4) |
 | **Tu pie derecho te va a traicionar** (49) | Pasó el control, sin publicar esta versión | [Bajar (15 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/sistema/videos/49_pie_y_seis/49_pie_y_seis.mp4) |
+| **Tu brazo va a subir solo** (50) | Pasó el control, programado | [Bajar (23 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/sistema/videos/50_brazo_que_sube/50_brazo_que_sube.mp4) |
+| **La piña te está comiendo a ti** (51) | Pasó el control, programado | [Bajar (14 MB)](https://github.com/mindglitch777-eng/canal-de-curiosidades/raw/main/sistema/videos/51_pina_que_muerde/51_pina_que_muerde.mp4) |
 
 Anteriores:
 
