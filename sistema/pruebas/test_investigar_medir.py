@@ -105,6 +105,13 @@ def test_lo_cotidiano_le_gana_al_truco_aunque_el_truco_tenga_mejor_motor(canal):
     assert temas.puntaje(dict(T, motor="dato", vivido=3, referencia_veces=10)) > temas.puntaje(truco)
 
 
+def test_hacer_algo_con_culpa_suma_pero_no_le_gana_a_lo_cotidiano(canal):
+    p = lambda **k: temas.puntaje(dict(T, referencia_veces=0, **k))
+    assert p(vivido=3, acto=2) > p(vivido=3, acto=1) > p(vivido=3, acto=0) > p(vivido=2, acto=2)
+    with pytest.raises(ValueError, match="acto"):
+        temas.agregar(dict(T, vivido=3, acto=5))
+
+
 def test_ganador_pide_secuela_una_sola_vez(canal, tmp_path):
     canal.guardar("videos.json", {"1": video(1, redes=dict(instagram=dict(id="a")))})
     medir.importar(lista(tmp_path, nodo("a", vistas=5000, shares=100)))
