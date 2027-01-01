@@ -10,7 +10,7 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 | `medir` | Buffer `list_posts` (first 100, includeMetrics, la organización de `config.json`). Guardar la respuesta en un archivo y `python3 -m canal medir archivo`. |
 | `investigar` | HasData, reels de las cuentas indicadas, **de a una** (en paralelo devuelve error 429). `python3 -m canal investigar archivos...` |
 | virales por vidIQ | Desde el 1/1/2027 y mientras HasData no tenga créditos (vuelve el 24/1): reclamar los 20 gratis del día con `vidiq_daily_credits_claim` y mirar hasta 4 cuentas de `config.json` con `vidiq_ig_profile_reels` (5 créditos cada una), rotando. La primera vez, ver qué campos devuelve y pasarlos al formato que lee `investigar` (`id`, `ownerUsername`, `url`, `timestamp`, `playsCount`, `likesCount`, `commentsCount`, `videoDuration`, `caption`), con una prueba. Nunca gastar créditos pagos. |
-| `temas` | Buscar temas con lo que está funcionando (`python3 -m canal informe`), cada uno con 2 fuentes abiertas de verdad. `python3 -m canal tema tema.json` |
+| `temas` | Buscar temas con lo que está funcionando (`python3 -m canal informe`), cada uno con 2 fuentes abiertas de verdad. **Regla de la persona (1/1/2027): momentos de todos los días que casi cualquiera vivió y no entiende** (golpearse el meñique, el primer cigarrillo). Escribir en `pregunta` cómo lo preguntaría la gente, y en `vivido` cuántos lo pasaron (3 casi todos, 2 muchos). Además tiene que pasar algo: daño, asco o una consecuencia, no una explicación neutra. `python3 -m canal tema tema.json` |
 | `secuela` | Un tema nuevo con el mismo motor y otra situación, con `"viene_de": "<publicacion>"`. No es repetir el video. |
 | `crear` | `python3 -m canal nuevo N nombre --tema ID` y seguir con «Hacer un video». |
 | `terminar` | Seguir el video desde el paso donde quedó. |
@@ -24,7 +24,7 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 
 ## Hacer un video
 
-1. **Guion.** Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. Los avisos «indicio» salen de un solo par de reels: cumplirlos cuando no fuercen el tema.
+1. **Guion.** La primera frase es general y rompe una idea que todos tienen; quien mira es el protagonista, y las preguntas que se abren se contestan recién en el último tramo. Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. Los avisos «indicio» salen de un solo par de reels: cumplirlos cuando no fuercen el tema.
 2. **Voz.** Sale sola con la clave en `GEMINI_API_KEY`, sólo para ese comando. Nunca escribirla en un archivo. Si se agotó el cupo del día, dejarlo para la próxima corrida.
 3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla, y mejor un acto que un estado (arrancar la cana, no alguien ya dormido). Piezas en `motor/`.
 4. **Mirar.** `python3 -m canal hoja N` y **abrir la imagen**. Arreglar lo que se vea mal y repetir.

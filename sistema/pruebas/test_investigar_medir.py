@@ -86,7 +86,7 @@ def test_duracion_se_decide_con_retencion(canal, tmp_path):
     assert aprender.duracion_sugerida()[0] == "largo"
 
 
-T = dict(titulo="Tu pie dibuja al revés", gancho="g", motor="reto", destinatario="el amigo que se cree coordinado", sorpresa="el pie obedece a la mano sin permiso", fuentes=["https://a", "https://b"])
+T = dict(titulo="Tu pie dibuja al revés", gancho="g", motor="reto", destinatario="el amigo que se cree coordinado", sorpresa="el pie obedece a la mano sin permiso", fuentes=["https://a", "https://b"], pregunta="¿por qué el pie no me obedece?", vivido=3)
 
 
 def test_temas_filtros(canal):
@@ -95,6 +95,14 @@ def test_temas_filtros(canal):
     with pytest.raises(ValueError, match="parece"): temas.agregar(dict(T, titulo="El pie que dibuja al revés"))
     with pytest.raises(ValueError, match="fuentes"): temas.agregar(dict(T, titulo="Otra cosa", fuentes=["https://a"]))
     with pytest.raises(ValueError, match="faltan"): temas.agregar(dict(T, titulo="Otra", gancho=""))
+    with pytest.raises(ValueError, match="faltan"): temas.agregar(dict(T, titulo="Otra", pregunta=""))
+    with pytest.raises(ValueError, match="cotidiano"): temas.agregar(dict(T, titulo="Otra", vivido=1))
+    with pytest.raises(ValueError, match="0 a 3"): temas.agregar(dict(T, titulo="Otra", vivido=9))
+
+
+def test_lo_cotidiano_le_gana_al_truco_aunque_el_truco_tenga_mejor_motor(canal):
+    truco = dict(T, motor="reto", vivido=1, referencia_veces=10, se_hace_con_el_cuerpo=True)
+    assert temas.puntaje(dict(T, motor="dato", vivido=3, referencia_veces=10)) > temas.puntaje(truco)
 
 
 def test_ganador_pide_secuela_una_sola_vez(canal, tmp_path):

@@ -10,7 +10,7 @@ MOTORES = ["reto", "miedo", "dato", "asco"]
 
 def tema(i, motor):
     p = ["lengua", "rodilla", "pestaña", "ombligo", "codo", "muela", "talón", "nuca", "uña", "ceja", "pulgar", "hombro", "axila", "encía", "cadera", "mejilla", "pupila", "costilla", "tobillo", "nariz", "oreja", "labio", "espalda", "muñeca", "frente", "barbilla", "párpado", "cuello", "vejiga", "hígado"][i % 30]
-    return dict(titulo=f"{p} {motor} extraordinario", gancho="x", motor=motor, destinatario="el amigo que nunca se ríe", sorpresa="algo que nadie espera que pase ahora", fuentes=["https://a", "https://b"])
+    return dict(titulo=f"{p} {motor} extraordinario", gancho="x", motor=motor, destinatario="el amigo que nunca se ríe", sorpresa="algo que nadie espera que pase ahora", fuentes=["https://a", "https://b"], pregunta="¿por qué pasa?", vivido=3)
 
 
 class Buffer:

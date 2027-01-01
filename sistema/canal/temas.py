@@ -1,7 +1,12 @@
-"""Banco de temas con puntaje. Claude propone; el puntaje ordena y los filtros descartan."""
+"""Banco de temas con puntaje. Claude propone; el puntaje ordena y los filtros descartan.
+
+Lo que más pesa es 'vivido': ¿cuánta gente ya pasó por ese momento y se quedó con la pregunta?
+  3 = casi todos, seguido (golpearse el meñique)   2 = mucha gente, alguna vez (el primer cigarrillo)
+  1 = hay que proponérselo (un truco o un reto)     0 = le pasa a pocos
+"""
 from . import datos as D, aprender
 
-OBLIGATORIOS = ["titulo", "gancho", "motor", "destinatario", "sorpresa", "fuentes"]
+OBLIGATORIOS = ["titulo", "gancho", "motor", "destinatario", "sorpresa", "fuentes", "pregunta", "vivido"]
 VACIAS = set("de la el los las un una y o que se te tu tus en no por con a al del es lo si su mas cuando como para esto esta".split())
 
 
@@ -22,20 +27,25 @@ def repetido(tema):
 
 def puntaje(t):
     """0 a 100. Pesa el motor (con lo que aprendimos), a quién se lo mandan y si ya explotó en otra cuenta."""
-    p = 40 * min(1.5, aprender.pesos().get(t["motor"], 1)) / 1.5
-    p += 20 if len(t["destinatario"].split()) >= 3 else 8
-    p += 20 * min(1, t.get("referencia_veces", 0) / 10)
-    p += 10 if t.get("se_hace_con_el_cuerpo") else 0
-    p += 10 if len(t["sorpresa"].split()) >= 6 else 3
+    p = 30 * min(1.5, aprender.pesos().get(t["motor"], 1)) / 1.5
+    p += 35 * t.get("vivido", 1) / 3
+    p += 10 if len(t["destinatario"].split()) >= 3 else 4
+    p += 15 * min(1, t.get("referencia_veces", 0) / 10)
+    p += 5 if t.get("se_hace_con_el_cuerpo") else 0
+    p += 5 if len(t["sorpresa"].split()) >= 6 else 1
     return round(p, 1)
 
 
 def agregar(t):
-    falta = [k for k in OBLIGATORIOS if not t.get(k)]
+    falta = [k for k in OBLIGATORIOS if t.get(k) in (None, "", [])]
     if falta:
         raise ValueError("faltan datos: " + ", ".join(falta))
     if len(t["fuentes"]) < 2:
         raise ValueError("hacen falta 2 fuentes para que un tema entre")
+    if t["vivido"] not in (0, 1, 2, 3):
+        raise ValueError("'vivido' va de 0 a 3")
+    if t["vivido"] < 2 and not t.get("viene_de"):
+        raise ValueError("no es un momento cotidiano: sólo entra si es la secuela de un ganador nuestro")
     r = repetido(t)
     if r and not t.get("version_nueva"):
         raise ValueError(f"se parece demasiado a {r[0][0]}: {r[0][1]}")
