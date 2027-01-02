@@ -1,0 +1,137 @@
+{
+ "numero": 52,
+ "nombre": "menique_y_sigues",
+ "titulo": "Te golpeas el meñique y sigues caminando",
+ "motor": "te_pasa",
+ "formato": "corto",
+ "destinatario": "el que camina descalzo a oscuras por su casa",
+ "respuesta": "Y a veces, ahí dentro, el huesito está partido.",
+ "giro": "Si no lo cuidas, puede quedar torcido.",
+ "vivido": 3,
+ "sucesos": [
+  {
+   "dice": "Estrellas el meñique contra la cama y sigues caminando.",
+   "tipo": "pasa",
+   "se_ve": "Dormitorio a oscuras: el pie entra veloz y el meñique, con cara, se aplasta contra la pata de la cama"
+  },
+  {
+   "dice": "Le cae encima tu peso, dos o tres veces.",
+   "tipo": "pasa",
+   "se_ve": "Tres copias de ti caen del techo, una sobre otra, arriba del dedito"
+  },
+  {
+   "dice": "Llega el primer mensajero, rapidísimo: ¡AY!",
+   "tipo": "pasa",
+   "se_ve": "Dentro de la pierna, un mensajero en moto sube por un túnel y toca la alarma del cerebro"
+  },
+  {
+   "dice": "Saltas. Insultas a la cama.",
+   "tipo": "pasa",
+   "se_ve": "Saltas por el cuarto agarrándote el pie y la cama se ofende"
+  },
+  {
+   "dice": "Crees que pasó... y llega el segundo, arrastrando un dolor pesado.",
+   "tipo": "pasa",
+   "se_ve": "Por el mismo túnel sube otro mensajero lento tirando de una bola enorme y la suelta en el cerebro"
+  },
+  {
+   "dice": "«No fue nada», dices. Y caminas.",
+   "tipo": "pasa",
+   "se_ve": "Pasillo: caminas rengueando con sonrisa falsa; el meñique te mira indignado"
+  },
+  {
+   "dice": "Adentro, el dedo se infla.",
+   "tipo": "pasa",
+   "se_ve": "Dentro del dedo entra líquido como en un bote y las paredes se hinchan"
+  },
+  {
+   "dice": "Se pone morado. Y tú sigues.",
+   "tipo": "pasa",
+   "se_ve": "Cocina: abres la heladera y el dedo, ya violeta, asoma gigante debajo de la mesa"
+  },
+  {
+   "dice": "Y a veces, ahí dentro, el huesito está partido.",
+   "tipo": "pasa",
+   "se_ve": "La cámara entra al dedo: un huesito despierta, se mira y se abre en dos"
+  },
+  {
+   "dice": "Si no lo cuidas, puede quedar torcido.",
+   "tipo": "pasa",
+   "se_ve": "Las dos mitades intentan darse la mano y se pegan de costado, chuecas"
+  },
+  {
+   "dice": "¿Chueco, o duele por días? Al médico.",
+   "tipo": "pasa",
+   "se_ve": "Consultorio: el médico abraza al meñique con el dedo de al lado y una cinta"
+  },
+  {
+   "dice": "Pero casi siempre se pasa en horas.",
+   "tipo": "pasa",
+   "se_ve": "El dedo se desinfla y se duerme tapado con una media"
+  },
+  {
+   "dice": "Envíaselo al que camina a oscuras.",
+   "tipo": "cierre",
+   "se_ve": "Otra persona avanza a oscuras hacia la misma cama y el meñique grita antes del golpe"
+  }
+ ],
+ "fuentes": [
+  "https://www.livescience.com/stubbing-your-toe-pain",
+  "https://my.clevelandclinic.org/health/diseases/broken-toe-fractured-toe",
+  "https://medlineplus.gov/ency/patientinstructions/000520.htm"
+ ],
+ "afirmaciones": [
+  {
+   "dice": "Le cae encima tu peso, dos o tres veces.",
+   "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
+   "cita": "a force equal to two to three times your body weight"
+  },
+  {
+   "dice": "Llega el primer mensajero, rapidísimo: ¡AY!",
+   "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
+   "cita": "send signals super efficiently"
+  },
+  {
+   "dice": "Crees que pasó... y llega el segundo, arrastrando un dolor pesado.",
+   "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
+   "cita": "The dull, aching pain that emerges seconds later arises from less-efficient C fibers"
+  },
+  {
+   "dice": "Y a veces, ahí dentro, el huesito está partido.",
+   "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
+   "cita": "in a minority of cases, a stubbed toe can result in more serious tissue injury, like a sprain, or even broken bones"
+  },
+  {
+   "dice": "Se pone morado.",
+   "fuente": "https://my.clevelandclinic.org/health/diseases/broken-toe-fractured-toe",
+   "cita": "Bruising or discoloration under your toenail that may extend to other parts of your foot"
+  },
+  {
+   "dice": "el dedo se infla",
+   "fuente": "https://my.clevelandclinic.org/health/diseases/broken-toe-fractured-toe",
+   "cita": "The most common signs of a toe fracture are throbbing pain and swelling."
+  },
+  {
+   "dice": "Si no lo cuidas, puede quedar torcido.",
+   "fuente": "https://my.clevelandclinic.org/health/diseases/broken-toe-fractured-toe",
+   "cita": "Without treatment, a broken toe can lead to complications, including: bone deformity"
+  },
+  {
+   "dice": "¿Chueco, o duele por días? Al médico.",
+   "fuente": "https://my.clevelandclinic.org/health/diseases/broken-toe-fractured-toe",
+   "cita": "Your toe may look crooked or have an abnormal appearance."
+  },
+  {
+   "dice": "Pero casi siempre se pasa en horas.",
+   "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
+   "cita": "the intense pain triggered by stubbing your toe usually resolves within minutes or hours"
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "¿Qué pasa en tu meñique si sigues caminando? 🦶 #shorts",
+  "youtube_descripcion": "Lo estrellas contra la cama, dices que no fue nada y sigues. Mira lo que pasa ahí adentro. Si el dedo queda chueco, se adormece o el dolor sigue por días, que lo vea un médico. #curiosidades #cuerpohumano",
+  "tiktok": "Dijiste que no fue nada... 🦶 Envíaselo al que camina a oscuras #curiosidades #cuerpohumano",
+  "instagram": "Dijiste que no fue nada y seguiste caminando 🦶 Envíaselo al que camina a oscuras por su casa. Si queda chueco o duele por días: médico. #curiosidades #cuerpohumano",
+  "comentario": "¿Contra qué mueble fue el peor? 👇"
+ }
+}

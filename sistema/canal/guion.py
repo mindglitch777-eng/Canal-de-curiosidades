@@ -1,7 +1,7 @@
 """Control del guion ANTES de gastar en voz y dibujo. 'falla' frena; 'aviso' obliga a mirar."""
 import json, re
 from pathlib import Path
-from . import datos as D
+from . import datos as D, reglas
 
 PALABRAS_SEG = 2.75        # ritmo medido en los 11 videos con la voz Iapetus
 TU = r"\b(te|ti|tu|tus|tuyo|tuya|contigo|tú)\b"
@@ -76,7 +76,7 @@ def revisar(carpeta, cfg=None):
     p("aviso", "el título no regala la respuesta", len(rk & {q[:5] for q in palabras(tx.get("youtube_titulo", ""))}) < 2)
     ya = [n for n, v in D.leer("videos.json", {}).items() if int(n) != int(f["numero"]) and v["titulo"] == f["titulo"]]
     p("falla", "no repite un video hecho", not ya, ", ".join(ya))
-    return P
+    return P + reglas.pruebas(c)
 
 
 def aprobado(P):

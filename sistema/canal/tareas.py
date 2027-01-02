@@ -1,6 +1,6 @@
 """El cerebro de la rutina: mira en qué estado está todo y dice qué hacer hoy, en orden."""
 import datetime as dt
-from . import datos as D, investigar, medir, publicar, temas, aprender
+from . import datos as D, investigar, medir, publicar, temas, aprender, reglas
 
 
 def hoy(cfg=None):
@@ -22,6 +22,11 @@ def hoy(cfg=None):
     for x in medir.resultados():
         if x["veredicto"].startswith("GANADOR") and not any(t.get("viene_de") == x["id"] for t in D.leer("temas.json", {}).values()):
             T.append(dict(hacer="secuela", por=f"{x['titulo']} rindió x{x['veces']} en {x['red']}", publicacion=x["id"]))
+    if reglas.pendientes():
+        T.append(dict(hacer="aprender", por="videos ya medidos sin lección: hasta anotarla no se puede empezar otro", videos=reglas.pendientes()))
+    duda = [k for k, b in reglas.balance().items() if b["dice"] == "en duda"]
+    if duda:
+        T.append(dict(hacer="revisar_reglas", por="a nuestros videos que las rompen les va igual o mejor", reglas=duda))
     vs = D.leer("videos.json", {})
     B = {r: len(publicar.banco(r)) for r in publicar.REDES}
     medio = [v["nombre"] for v in vs.values() if v.get("estado") == "en_proceso"]

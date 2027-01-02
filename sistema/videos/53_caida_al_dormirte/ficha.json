@@ -1,0 +1,122 @@
+{
+ "numero": 53,
+ "nombre": "caida_al_dormirte",
+ "titulo": "Te caes de la cama sin moverte",
+ "motor": "te_pasa",
+ "formato": "corto",
+ "destinatario": "quien duerme al lado tuyo y recibe la patada",
+ "respuesta": "Y en la base de tu cerebro se escapa un chispazo.",
+ "giro": "Con café o ejercicio de noche, puede haber más chispazos.",
+ "vivido": 3,
+ "sucesos": [
+  {
+   "dice": "Te duermes... y te caes de la cama sin moverte.",
+   "tipo": "pasa",
+   "se_ve": "Dormitorio de noche: la cama se abre como una trampa y caes al vacío con la almohada"
+  },
+  {
+   "dice": "¡Pum! Pateas. Abres los ojos. Sigues acostado.",
+   "tipo": "pasa",
+   "se_ve": "Golpe seco: estás en la cama, tapado, con los ojos como platos"
+  },
+  {
+   "dice": "Y quien duerme contigo recibió la patada.",
+   "tipo": "pasa",
+   "se_ve": "La otra persona sale volando envuelta en la sábana y te mira desde el piso"
+  },
+  {
+   "dice": "¿Quién te empujó? Volvamos atrás.",
+   "tipo": "pasa",
+   "se_ve": "Todo se rebobina: la persona vuelve a la cama y tus ojos se cierran"
+  },
+  {
+   "dice": "Tus músculos sueltan las sogas.",
+   "tipo": "pasa",
+   "se_ve": "Dentro del cuerpo, los músculos con cara sueltan sogas y se tiran a dormir en hamacas"
+  },
+  {
+   "dice": "Empiezas un sueño: bajas una escalera.",
+   "tipo": "pasa",
+   "se_ve": "Sueño en colores: bajas feliz una escalera en las nubes, en pijama"
+  },
+  {
+   "dice": "Y en la base de tu cerebro se escapa un chispazo.",
+   "tipo": "pasa",
+   "se_ve": "En la sala de máquinas del cerebro, una chispa traviesa salta del tablero mientras el guardia ronca"
+  },
+  {
+   "dice": "Los científicos lo persiguen. Todavía no lo atrapan.",
+   "tipo": "pasa",
+   "se_ve": "Tres científicos con redes corren detrás de la chispa y se chocan"
+  },
+  {
+   "dice": "El chispazo baja, y ¡zas!, tu pierna patea.",
+   "tipo": "pasa",
+   "se_ve": "La chispa baja por la espalda como tobogán y pisa el botón de la pierna"
+  },
+  {
+   "dice": "En tu sueño, el escalón desaparece.",
+   "tipo": "pasa",
+   "se_ve": "El escalón se ríe y se esfuma justo debajo de tu pie"
+  },
+  {
+   "dice": "Con café o ejercicio de noche, puede haber más chispazos.",
+   "tipo": "pasa",
+   "se_ve": "Cae una taza de café en la sala de máquinas y la chispa se vuelve una pandilla"
+  },
+  {
+   "dice": "Tranquilo: siete de cada diez dieron la misma patada.",
+   "tipo": "pasa",
+   "se_ve": "Edificio de noche cortado al medio: en cada cuarto una pierna patea a la vez"
+  },
+  {
+   "dice": "Envíaselo a quien te pateó anoche.",
+   "tipo": "cierre",
+   "se_ve": "Vuelve el primer dormitorio: los ojos se cierran y la cama empieza a abrirse"
+  }
+ ],
+ "fuentes": [
+  "https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+  "https://www.mcgill.ca/oss/article/did-you-know/hypnic-jerks",
+  "https://theconversation.com/why-do-you-feel-like-youre-falling-when-you-go-to-sleep-62059"
+ ],
+ "afirmaciones": [
+  {
+   "dice": "Te duermes... y te caes de la cama sin moverte.",
+   "fuente": "https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+   "cita": "it often feels like a jolt, a falling sensation, or a sudden kick from your own body"
+  },
+  {
+   "dice": "Y en la base de tu cerebro se escapa un chispazo.",
+   "fuente": "https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+   "cita": "it's suspected that a misfire sometimes occurs between nerves in the reticular brainstem"
+  },
+  {
+   "dice": "Los científicos lo persiguen. Todavía no lo atrapan.",
+   "fuente": "https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+   "cita": "Researchers don't know for certain what causes hypnic jerks, but there are some theories."
+  },
+  {
+   "dice": "En tu sueño, el escalón desaparece.",
+   "fuente": "https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+   "cita": "may be accompanied by a brief dream or startled feeling"
+  },
+  {
+   "dice": "Con café o ejercicio de noche, puede haber más chispazos.",
+   "fuente": "https://theconversation.com/why-do-you-feel-like-youre-falling-when-you-go-to-sleep-62059",
+   "cita": "caffeine (or other stimulants) and/or vigorous exercise in the evening"
+  },
+  {
+   "dice": "Tranquilo: siete de cada diez dieron la misma patada.",
+   "fuente": "https://www.mcgill.ca/oss/article/did-you-know/hypnic-jerks",
+   "cita": "In fact 70% of the population experience this phenomenon"
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "¿Por qué te caes justo cuando te duermes? 😴 #shorts",
+  "youtube_descripcion": "Ese sacudón al dormirte se llama mioclonía hípnica. El chispazo es la sospecha principal, no está demostrado. Casi siempre es inofensivo; si no te deja dormir, consúltalo. #curiosidades #sueño #cuerpohumano",
+  "tiktok": "Te caes... y nunca saliste de la cama 😴 Envíaselo a quien te pateó anoche #curiosidades #sueño",
+  "instagram": "Te caes y nunca saliste de la cama 😴 Envíaselo a quien te pateó anoche. Casi siempre es inofensivo; si no te deja dormir, consúltalo. #curiosidades #sueño #cuerpohumano",
+  "comentario": "¿Tú pateas o te patean? 👇"
+ }
+}

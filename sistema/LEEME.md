@@ -24,11 +24,14 @@ investigar ─► temas con puntaje ─► guion ─► voz ─► dibujo ─►
 | `nuevo N nombre --tema ID` | Empezar un video |
 | `guion N`, `hoja N`, `exportar N`, `control N` | Los pasos de un video |
 | `aprobar N jurado.json` | Cerrar el control |
+| `reglas` | Qué es obligatorio y qué está prohibido, con su evidencia (`reglas.json`) |
+| `critica N` | Autocrítica de cualquier video contra las reglas, también los viejos |
+| `leccion l.json` | Sumar evidencia a una regla o crear una nueva |
 | `enlazar N`, `plan`, `anotar N ...` | Publicación |
 
 ## Frenos
 
-- Un video sólo se aprueba con todas las pruebas en verde y las cinco respuestas del jurado. La aprobación queda atada a la huella del archivo: si cambia un byte, se pierde.
+- Un video sólo se aprueba con todas las pruebas en verde y las respuestas del jurado: cinco fijas y una por cada regla que se comprueba mirando (desde el video 52). La aprobación queda atada a la huella del archivo: si cambia un byte, se pierde.
 - El plan no sale si está en pausa, si no hay permiso o si no se leyó Buffer en las últimas 3 horas.
 - Una corrida cortada a la mitad no duplica: al volver a leer Buffer reconoce lo que ya se envió.
 - Instagram, tres por día (12:00, 18:00 y 21:30); TikTok, una (20:00). La cola cubre tres días y nunca pasa de 10 por red, el tope del plan gratis.

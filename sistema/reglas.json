@@ -1,0 +1,172 @@
+{
+ "desde_video": 52,
+ "nota": "Cada regla frena. Nace con evidencia y se corrige con evidencia: 'python3 -m canal reglas' muestra qué dicen nuestros números. Base actual: tres pares de reels (espina y costra contra pis y cana; moneda contra sueño), una muestra chica.",
+ "reglas": [
+  {
+   "id": "acto_primero",
+   "tipo": "obligatorio",
+   "control": "guion",
+   "texto": "La primera frase ya es un acto que pasa, y su consecuencia llega antes del segundo 4",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "La espina (243 mil): «te la tragas y se te clava», toses y agua antes del 4. El pis (1.100) gasta 6 s en un cartel.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "siempre_pasa_algo",
+   "tipo": "obligatorio",
+   "control": "guion",
+   "texto": "Nunca pasan más de 4 segundos sin que le ocurra algo nuevo a la persona o al objeto",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Espina y costra: algo nuevo cada 1 a 3 s. El sueño (2.300) y la cana de EfectoCurioso (1.900) se quedan explicando.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "sin_explicar",
+   "tipo": "prohibido",
+   "control": "guion",
+   "texto": "Frenar para explicar: como mucho una frase que explica, de 15 palabras o menos",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "La costra (227 mil) explica una sola vez, en 14 palabras. La cana (1.900) explica folículo y pigmento desde el segundo 5.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "lo_peor_se_ve",
+   "tipo": "obligatorio",
+   "control": "guion",
+   "texto": "En la segunda mitad pasa algo peor, y se ve ocurrir",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "La espina asoma por el cuello; la costra deja cicatriz; la moneda se atasca. El sueño no tiene nada peor.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "tema_cotidiano",
+   "tipo": "obligatorio",
+   "control": "guion",
+   "texto": "El tema es un momento que mucha gente ya vivió (vivido 2 o 3)",
+   "evidencia": [
+    {
+     "fecha": "2027-01-01",
+     "dice": "Lo pidió la persona. 136 reels: lo que uno hace con su cuerpo, mediana 429 mil; historia y marcas, 9 mil.",
+     "a_favor": true
+    },
+    {
+     "fecha": "2027-01-02",
+     "dice": "EfectoCurioso, 50 Shorts: cuerpo cotidiano 12 de 27 sobre 20 mil; el resto 0 de 17.",
+     "a_favor": true
+    },
+    {
+     "fecha": "2027-01-01",
+     "dice": "Cotidiano solo no alcanza: el sueño después de comer, 21 mil.",
+     "a_favor": false
+    }
+   ]
+  },
+  {
+   "id": "cartel_que_repite",
+   "tipo": "prohibido",
+   "control": "escena",
+   "texto": "Carteles que repiten lo que la voz ya dice",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Los que no explotaron traen carteles y etiquetas; espina y costra casi no. Nuestros 14, 50 y 51 tienen cartel en casi toda escena.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "pocos_carteles",
+   "tipo": "prohibido",
+   "control": "escena",
+   "texto": "Carteles en más de una de cada cuatro tomas",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Misma comparación que cartel_que_repite.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "arranque_sin_cartel",
+   "tipo": "prohibido",
+   "control": "escena",
+   "texto": "Arrancar con un cartel: la primera toma no lleva ninguno",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "El pis (1.100) arranca con «Cosas que nunca deberías aguantar, parte 4».",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "sin_esquemas",
+   "tipo": "prohibido",
+   "control": "mirar",
+   "texto": "Esquemas sueltos, medidores, flechas o cortes con etiquetas en lugar de una escena",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Pis: medidor de ganas y esquemas. Cana: corte 3D con etiquetas y medidor.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "lugar_con_fondo",
+   "tipo": "obligatorio",
+   "control": "mirar",
+   "texto": "Cada escena pasa en un lugar con fondo y profundidad, nunca sobre un fondo vacío",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Espina y costra: personajes planos sobre escenarios 3D con profundidad.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "objeto_personaje",
+   "tipo": "obligatorio",
+   "control": "mirar",
+   "texto": "El objeto o las células actúan como personajes: quieren algo y lo hacen",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "La espina se va de paseo; los obreros arreglan la piel; los gérmenes entran por el techo roto.",
+     "a_favor": true
+    }
+   ]
+  },
+  {
+   "id": "eventos_en_pantalla",
+   "tipo": "obligatorio",
+   "control": "eventos",
+   "texto": "Mirando sin sonido: el acto se ve en el segundo 1, la consecuencia antes del 4 y algo nuevo cada 4 segundos o menos",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Los tres que explotaron lo cumplen, vistos por cuadros.",
+     "a_favor": true
+    }
+   ]
+  }
+ ]
+}

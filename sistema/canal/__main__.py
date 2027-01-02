@@ -1,7 +1,7 @@
 """python3 -m canal <orden>. Ver LEEME.md para la lista."""
 import argparse, json, re, shutil, sys
 from pathlib import Path
-from . import aprender, control, datos as D, guion, investigar, medir, producir, publicar, tareas, temas
+from . import aprender, control, datos as D, guion, investigar, medir, producir, publicar, reglas, tareas, temas
 
 VIDEOS = D.RAIZ / "videos"
 
@@ -21,7 +21,8 @@ def ver(x):
 
 def principal(argv=None):
     a = argparse.ArgumentParser(prog="canal"); s = a.add_subparsers(dest="orden", required=True)
-    s.add_parser("hoy"); s.add_parser("informe")
+    s.add_parser("hoy"); s.add_parser("informe"); s.add_parser("reglas")
+    s.add_parser("critica").add_argument("video"); s.add_parser("leccion").add_argument("json")
     for n in ("investigar", "medir"):
         s.add_parser(n).add_argument("archivos", nargs="*")
     q = s.add_parser("tema"); q.add_argument("json", nargs="?")
@@ -34,6 +35,10 @@ def principal(argv=None):
     o = a.parse_args(argv)
     if o.orden == "hoy": ver(tareas.hoy())
     elif o.orden == "informe": ver(medir.informe() + "\n" + investigar.informe())
+    elif o.orden == "reglas": ver(reglas.informe())
+    elif o.orden == "critica":
+        for k, (bien, dato) in reglas.critica(carpeta(o.video)).items(): ver(f"  {'?' if bien is None else 'bien' if bien else 'FALLA':<5}  {k}: {dato}")
+    elif o.orden == "leccion": reglas.leccion(json.loads(Path(o.json).read_text(encoding="utf-8"))); ver(reglas.informe())
     elif o.orden == "investigar":
         for f in D.archivos(o.archivos): ver(investigar.importar(f))
         ver(investigar.informe())
@@ -50,9 +55,12 @@ def principal(argv=None):
         c = VIDEOS / f"{o.numero:02d}_{o.nombre}"; vs = D.leer("videos.json", {})
         if str(o.numero) in vs or c.exists():
             raise producir.Freno(f"el número {o.numero} ya está usado")
+        if reglas.pendientes():
+            raise producir.Freno("antes de empezar otro, anotar la lección de: " + ", ".join(reglas.pendientes()))
+        ver(reglas.informe())
         t = D.leer("temas.json", {}); m = t.get(o.tema or "", {})
         c.mkdir(parents=True)
-        (c / "ficha.json").write_text(json.dumps(dict(numero=o.numero, nombre=o.nombre, titulo=m.get("titulo", ""), motor=m.get("motor", ""), formato=aprender.duracion_sugerida()[0], destinatario=m.get("destinatario", ""), respuesta="", giro="", fuentes=m.get("fuentes", []), afirmaciones=[], textos={k: "" for k in guion.TEXTOS}), ensure_ascii=False, indent=1), encoding="utf-8")
+        (c / "ficha.json").write_text(json.dumps(dict(numero=o.numero, nombre=o.nombre, titulo=m.get("titulo", ""), motor=m.get("motor", ""), formato=aprender.duracion_sugerida()[0], destinatario=m.get("destinatario", ""), respuesta="", giro="", vivido=m.get("vivido", 0), sucesos=[], fuentes=m.get("fuentes", []), afirmaciones=[], textos={k: "" for k in guion.TEXTOS}), ensure_ascii=False, indent=1), encoding="utf-8")
         vs[str(o.numero)] = dict(nombre=c.name, titulo=m.get("titulo", o.nombre), motor=m.get("motor", "dato"), estado="en_proceso", creado=D.ahora().isoformat(timespec="seconds"), redes={})
         D.guardar("videos.json", vs)
         if m: t[o.tema]["estado"] = f"video {o.numero}"; D.guardar("temas.json", t)

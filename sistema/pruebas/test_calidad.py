@@ -70,7 +70,8 @@ def test_rotulos_cortados_tapados_y_encimados():
     assert control.rotulos({x: [["PASA", -30, 500, 300, 600]] for x in t[:5]}) == ({}, {})     # transición
 
 
-JURADO = {k: dict(bien=True, que_vi="miré los cuarenta cuadros de la hoja uno por uno") for k in control.JURADO}
+JURADO = {k: dict(bien=True, que_vi="miré los cuarenta cuadros de la hoja uno por uno") for k in [*control.JURADO, "sin_esquemas", "lugar_con_fondo", "objeto_personaje", "eventos_en_pantalla"]}
+JURADO["eventos_en_pantalla"]["eventos"] = [[i * 3, f"pasa la cosa {i}"] for i in range(13)]
 
 
 @pytest.fixture

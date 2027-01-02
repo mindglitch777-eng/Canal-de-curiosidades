@@ -5,7 +5,7 @@ La aprobación queda atada a la huella del archivo: si el video cambia, se pierd
 """
 import hashlib, json, re, subprocess
 from pathlib import Path
-from . import datos as D, guion, producir
+from . import datos as D, guion, producir, reglas
 
 JURADO = {
     "primer_segundo": "Sin sonido, ¿el primer cuadro frena el dedo y se entiende de qué va?",
@@ -117,11 +117,15 @@ def aprobar(carpeta, respuestas):
     if malas:
         raise producir.Freno("no pasa el control: " + "; ".join(malas))
     falta = [k for k in JURADO if not (respuestas.get(k, {}).get("bien") is True and len(respuestas[k].get("que_vi", "").split()) >= 8)]
+    f = json.loads((c / "ficha.json").read_text(encoding="utf-8")); mp4 = c / f"{c.name}.mp4"
+    d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout)
+    falta += reglas.jurado_falta(f["numero"], respuestas, d)
     if falta:
         raise producir.Freno("el jurado no aprobó o no explicó: " + ", ".join(falta))
-    f = json.loads((c / "ficha.json").read_text(encoding="utf-8")); mp4 = c / f"{c.name}.mp4"
     (c / "control.json").write_text(json.dumps(dict(huella=huella(mp4), cuando=D.ahora().isoformat(timespec="seconds"), pruebas=P, jurado=respuestas), ensure_ascii=False, indent=1), encoding="utf-8")
-    d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout)
+    if reglas.rige(f["numero"]):      # qué reglas cumplió: con esto se compara después cómo le fue
+        M = D.leer("auditoria.json", {}); M[str(f["numero"])] = {r["id"]: dict(bien=True, que_vi=respuestas.get(r["id"], {}).get("que_vi", "control automático")) for r in reglas.todas()["reglas"]}
+        D.guardar("auditoria.json", M)
     vs = D.leer("videos.json", {}); k = str(f["numero"])
     vs[k] = dict(vs.get(k, {}), nombre=c.name, titulo=f["titulo"], motor=f["motor"], segundos=round(d, 1), estado="aprobado", huella=huella(mp4), textos=f["textos"], redes=vs.get(k, {}).get("redes", {}))
     vs[k].pop("url", None)

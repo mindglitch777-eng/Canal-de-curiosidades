@@ -24,15 +24,23 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 
 ## Hacer un video
 
-1. **Guion.** La primera frase es general y rompe una idea que todos tienen; quien mira es el protagonista, y las preguntas que se abren se contestan recién en el último tramo. Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. Los avisos «indicio» salen de pocos pares de reels: cumplirlos cuando no fuercen el tema.
+0. **Leer las reglas.** `python3 -m canal reglas`. Son las de la persona (2/1/2027): lo que hacen los virales es obligatorio y lo que hacen los que fallan **frena**, sin excepción. Cada una guarda su evidencia. `nuevo` las muestra y no deja empezar si falta una lección.
+1. **Guion.** La primera frase es general y rompe una idea que todos tienen; quien mira es el protagonista, y las preguntas que se abren se contestan recién en el último tramo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. En `sucesos`, partir el guion entero en orden: `dice`, `se_ve` (qué ocurre en pantalla) y `tipo` (`pasa`, `explica`, `pregunta`, `cierre`), con honestidad: si no ocurre nada nuevo, no es `pasa`. Ejemplos: `52_menique_y_sigues` y `53_caida_al_dormirte`. Los avisos «indicio» salen de pocos pares de reels: cumplirlos cuando no fuercen el tema.
    **Que pase, no que se explique** (tres pares de reels, 2/1/2027): el acto se ve en el segundo 1 y su consecuencia antes del 4; la primera frase puede contarlo y dejar la pregunta para el título. Cada 2 o 3 segundos le pasa algo nuevo a la persona o al objeto. Un dato entra como un hecho: «le acabas de arrancar el techo», no «la costra protege la piel nueva». Lo peor va en la segunda mitad y se ve. El mito es opcional. Modelos de ritmo, sin copiar frases ni personajes: la espina y la costra, al final de `/mnt/project-files/analisis_virales/notas_grabaciones.md`.
 2. **Voz.** Sale sola con la clave en `GEMINI_API_KEY`, sólo para ese comando. Nunca escribirla en un archivo. Si se agotó el cupo del día, dejarlo para la próxima corrida.
    **Duración:** la que pide `tareas` (hoy «corto»: apuntar a 32 s, entre 80 y 90 palabras). No pasar a «largo» porque el tema dé para más: se recorta el tema. Los 50 s de la primera tanda no son el modelo.
 3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla, y mejor un acto que un estado (arrancar la cana, no alguien ya dormido). Lugares con fondo y profundidad, no fondos vacíos; el objeto o las células son personajes que actúan. Nada de carteles que repitan la voz, medidores ni esquemas sueltos: un cartel sólo si dice algo que no se oye ni se ve. Piezas en `motor/`.
 4. **Mirar.** `python3 -m canal hoja N` y **abrir la imagen**. Arreglar lo que se vea mal y repetir.
 5. **Exportar** con `python3 -m canal exportar N` y **controlar** con `python3 -m canal control N`.
-6. **Jurado.** `python3 -m canal mirar N`, abrir la imagen y contestar las cinco preguntas de `canal/control.py` (`JURADO`) en un json: `{"dibujo": {"bien": true, "que_vi": "..."}, ...}`. Escribir lo que se vio, no lo que se esperaba. Si algo no está bien, va `false` y se arregla. `python3 -m canal aprobar N jurado.json`.
+6. **Jurado.** `python3 -m canal mirar N`, abrir la imagen y contestar las cinco preguntas de `canal/control.py` (`JURADO`) en un json: `{"dibujo": {"bien": true, "que_vi": "..."}, ...}`. Escribir lo que se vio, no lo que se esperaba. Si algo no está bien, va `false` y se arregla. Además, una respuesta por cada regla que se comprueba mirando (`sin_esquemas`, `lugar_con_fondo`, `objeto_personaje`, las que se agreguen, y `eventos_en_pantalla` con `"eventos": [[segundo, "qué pasa"], ...]` hasta el final). `python3 -m canal aprobar N jurado.json`.
 7. Commit, push y `python3 -m canal enlazar N`.
+
+## Aprender de cada video
+
+`hoy` pide `aprender` cuando un video cumple 48 h medido. Mirar cómo le fue, dónde se fue la gente (`retencion.json` en los datos privados, si hay) y qué regla explica el resultado. Anotarlo con `python3 -m canal leccion l.json`:
+- `{"video": 52, "que_paso": "...", "regla": "acto_primero", "a_favor": true}` suma evidencia a favor o en contra;
+- con `"nueva": {"id": "...", "tipo": "prohibido", "texto": "..."}` crea una regla que frena desde ese momento.
+Un error encontrado al mirar también se anota así. `reglas.json` es público: ahí no van nuestros números. Si `hoy` pide `revisar_reglas`, nuestros videos la contradicen (5 o más de cada lado): corregirla en `reglas.json` con la evidencia al lado y contárselo a la persona. Ojo: los que rompen las reglas son todos anteriores, así que la época también puede explicar la diferencia.
 
 ## Lo que no se hace nunca
 
