@@ -26,6 +26,7 @@ La hace Claude, sin que la persona intervenga. Gastar poco: una pasada por día,
 
 1. **Guion.** La primera frase es general y rompe una idea que todos tienen; quien mira es el protagonista, y las preguntas que se abren se contestan recién en el último tramo. Leer los videos `49_pie_y_seis` y `41_lengua` como modelo. Completar `ficha.json` y `g.txt`. En `afirmaciones`, cada dato con su fuente **abierta en esta corrida** y la cita textual. Si la fuente dice menos que el guion, cambia el guion. `python3 -m canal guion N` hasta que diga PASA. Los avisos «indicio» salen de un solo par de reels: cumplirlos cuando no fuercen el tema.
 2. **Voz.** Sale sola con la clave en `GEMINI_API_KEY`, sólo para ese comando. Nunca escribirla en un archivo. Si se agotó el cupo del día, dejarlo para la próxima corrida.
+   **Duración:** la que pide `tareas` (hoy «corto»: apuntar a 32 s, entre 80 y 90 palabras). No pasar a «largo» porque el tema dé para más: se recorta el tema. Los 50 s de la primera tanda no son el modelo.
 3. **Dibujo.** `escena.js`: una toma por idea, ninguna de más de 9 segundos, la primera con el hecho en pantalla, y mejor un acto que un estado (arrancar la cana, no alguien ya dormido). Piezas en `motor/`.
 4. **Mirar.** `python3 -m canal hoja N` y **abrir la imagen**. Arreglar lo que se vea mal y repetir.
 5. **Exportar** con `python3 -m canal exportar N` y **controlar** con `python3 -m canal control N`.
