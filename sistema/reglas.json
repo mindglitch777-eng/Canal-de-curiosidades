@@ -55,6 +55,19 @@
    ]
   },
   {
+   "id": "corte_final",
+   "tipo": "prohibido",
+   "control": "guion",
+   "texto": "Seguir después de la última revelación: el video termina 3 segundos después como mucho, sin resumen, consuelo ni lista de ejemplos",
+   "evidencia": [
+    {
+     "fecha": "2027-01-02",
+     "dice": "Curvas de retención de tres videos propios: en los tres, la caída más fuerte del final empieza cuando se acaba la intriga (lista, resumen o consuelo).",
+     "a_favor": true
+    }
+   ]
+  },
+  {
    "id": "tema_cotidiano",
    "tipo": "obligatorio",
    "control": "guion",

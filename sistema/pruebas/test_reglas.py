@@ -36,6 +36,8 @@ def test_los_guiones_nuevos_pasan_y_los_viejos_no_las_llevan(nuevo):
     (lambda f: [f["sucesos"][i].update(tipo="explica") for i in (4, 5)], "sin_explicar"),
     (lambda f: [f["sucesos"][i].update(tipo="pregunta") for i in (4, 5)], "siempre_pasa_algo"),
     (lambda f: f.update(giro=f["sucesos"][1]["dice"]), "lo_peor_se_ve"),
+    (lambda f: [x.pop("revela", 0) for x in f["sucesos"]], "corte_final"),
+    (lambda f: [x.pop("revela", 0) for x in f["sucesos"][-3:]], "corte_final"),
     (lambda f: f.update(vivido=1), "tema_cotidiano"),
     (lambda f: f.update(sucesos=[]), "acto_primero"),
     (lambda f: f["sucesos"].pop(3), "siempre_pasa_algo"),

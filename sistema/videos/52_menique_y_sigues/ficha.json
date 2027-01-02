@@ -5,7 +5,7 @@
  "motor": "te_pasa",
  "formato": "corto",
  "destinatario": "el que camina descalzo a oscuras por su casa",
- "respuesta": "Y a veces, ahí dentro, el huesito está partido.",
+ "respuesta": "Pero a veces, ahí dentro, el huesito está partido.",
  "giro": "Si no lo cuidas, puede quedar torcido.",
  "vivido": 3,
  "sucesos": [
@@ -50,29 +50,26 @@
    "se_ve": "Cocina: abres la heladera y el dedo, ya violeta, asoma gigante debajo de la mesa"
   },
   {
-   "dice": "Y a veces, ahí dentro, el huesito está partido.",
-   "tipo": "pasa",
-   "se_ve": "La cámara entra al dedo: un huesito despierta, se mira y se abre en dos"
-  },
-  {
-   "dice": "Si no lo cuidas, puede quedar torcido.",
-   "tipo": "pasa",
-   "se_ve": "Las dos mitades intentan darse la mano y se pegan de costado, chuecas"
-  },
-  {
-   "dice": "¿Chueco, o duele por días? Al médico.",
-   "tipo": "pasa",
-   "se_ve": "Consultorio: el médico abraza al meñique con el dedo de al lado y una cinta"
-  },
-  {
-   "dice": "Pero casi siempre se pasa en horas.",
+   "dice": "Casi siempre se pasa en horas.",
    "tipo": "pasa",
    "se_ve": "El dedo se desinfla y se duerme tapado con una media"
   },
   {
-   "dice": "Envíaselo al que camina a oscuras.",
+   "dice": "Pero a veces, ahí dentro, el huesito está partido.",
+   "tipo": "pasa",
+   "se_ve": "La cámara entra al dedo: un huesito despierta, se mira y se abre en dos",
+   "revela": true
+  },
+  {
+   "dice": "Si no lo cuidas, puede quedar torcido.",
+   "tipo": "pasa",
+   "se_ve": "Las dos mitades intentan darse la mano y se pegan de costado, chuecas",
+   "revela": true
+  },
+  {
+   "dice": "¿Chueco, o duele por días? Al médico.",
    "tipo": "cierre",
-   "se_ve": "Otra persona avanza a oscuras hacia la misma cama y el meñique grita antes del golpe"
+   "se_ve": "Consultorio: el médico abraza al meñique con el dedo de al lado y una cinta"
   }
  ],
  "fuentes": [
@@ -97,7 +94,7 @@
    "cita": "The dull, aching pain that emerges seconds later arises from less-efficient C fibers"
   },
   {
-   "dice": "Y a veces, ahí dentro, el huesito está partido.",
+   "dice": "Pero a veces, ahí dentro, el huesito está partido.",
    "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
    "cita": "in a minority of cases, a stubbed toe can result in more serious tissue injury, like a sprain, or even broken bones"
   },
@@ -122,7 +119,7 @@
    "cita": "Your toe may look crooked or have an abnormal appearance."
   },
   {
-   "dice": "Pero casi siempre se pasa en horas.",
+   "dice": "Casi siempre se pasa en horas.",
    "fuente": "https://www.livescience.com/stubbing-your-toe-pain",
    "cita": "the intense pain triggered by stubbing your toe usually resolves within minutes or hours"
   }

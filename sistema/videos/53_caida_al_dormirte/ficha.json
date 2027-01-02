@@ -6,7 +6,7 @@
  "formato": "corto",
  "destinatario": "quien duerme al lado tuyo y recibe la patada",
  "respuesta": "Y en la base de tu cerebro se escapa un chispazo.",
- "giro": "Con café o ejercicio de noche, puede haber más chispazos.",
+ "giro": "Pero con café o ejercicio de noche, puede haber más chispazos.",
  "vivido": 3,
  "sucesos": [
   {
@@ -42,7 +42,8 @@
   {
    "dice": "Y en la base de tu cerebro se escapa un chispazo.",
    "tipo": "pasa",
-   "se_ve": "En la sala de máquinas del cerebro, una chispa traviesa salta del tablero mientras el guardia ronca"
+   "se_ve": "En la sala de máquinas del cerebro, una chispa traviesa salta del tablero mientras el guardia ronca",
+   "revela": true
   },
   {
    "dice": "Los científicos lo persiguen. Todavía no lo atrapan.",
@@ -60,14 +61,15 @@
    "se_ve": "El escalón se ríe y se esfuma justo debajo de tu pie"
   },
   {
-   "dice": "Con café o ejercicio de noche, puede haber más chispazos.",
-   "tipo": "pasa",
-   "se_ve": "Cae una taza de café en la sala de máquinas y la chispa se vuelve una pandilla"
-  },
-  {
    "dice": "Tranquilo: siete de cada diez dieron la misma patada.",
    "tipo": "pasa",
    "se_ve": "Edificio de noche cortado al medio: en cada cuarto una pierna patea a la vez"
+  },
+  {
+   "dice": "Pero con café o ejercicio de noche, puede haber más chispazos.",
+   "tipo": "pasa",
+   "se_ve": "Cae una taza de café en la sala de máquinas y la chispa se vuelve una pandilla",
+   "revela": true
   },
   {
    "dice": "Envíaselo a quien te pateó anoche.",
@@ -102,7 +104,7 @@
    "cita": "may be accompanied by a brief dream or startled feeling"
   },
   {
-   "dice": "Con café o ejercicio de noche, puede haber más chispazos.",
+   "dice": "Pero con café o ejercicio de noche, puede haber más chispazos.",
    "fuente": "https://theconversation.com/why-do-you-feel-like-youre-falling-when-you-go-to-sleep-62059",
    "cita": "caffeine (or other stimulants) and/or vigorous exercise in the evening"
   },

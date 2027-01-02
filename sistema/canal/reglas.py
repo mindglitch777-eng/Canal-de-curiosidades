@@ -29,7 +29,7 @@ def _palabras(t):
 def _guion(f, t):
     """{regla: (bien, dato)} con 'sucesos': el guion partido en orden, diciendo de cada parte qué se ve y de qué tipo es."""
     from .guion import PALABRAS_SEG
-    S, ids = f.get("sucesos") or [], ("acto_primero", "siempre_pasa_algo", "sin_explicar", "lo_peor_se_ve")
+    S, ids = f.get("sucesos") or [], ("acto_primero", "siempre_pasa_algo", "sin_explicar", "lo_peor_se_ve", "corte_final")
     r = dict(tema_cotidiano=(f.get("vivido", 0) >= 2, f"vivido {f.get('vivido', 'sin anotar')}"))
     limpio = lambda x: " ".join(_palabras(x))
     mal = "falta 'sucesos' en la ficha" if not S else "los sucesos no cubren el guion entero y en orden" if limpio(" ".join(s.get("dice", "") for s in S)) != limpio(t) else \
@@ -55,6 +55,9 @@ def _guion(f, t):
     g = f.get("giro", ""); en = next((i for i, s in enumerate(S) if g and limpio(s["dice"]) in limpio(g) or limpio(g) in limpio(s["dice"])), None)
     d = ini[en] / (n / PALABRAS_SEG) if en is not None else None
     r["lo_peor_se_ve"] = (d is not None and .45 <= d <= .9 and S[en]["tipo"] == "pasa", "el giro no coincide con un suceso" if d is None else f"en el {d:.0%}, tipo «{S[en]['tipo']}»")
+    u = max((i for i, s in enumerate(S) if s.get("revela")), default=None)
+    cola = None if u is None else sum(len(_palabras(s["dice"])) for s in S[u + 1:]) / PALABRAS_SEG
+    r["corte_final"] = (cola is not None and cola <= 3.2 and S[u]["tipo"] == "pasa", "ningún suceso lleva 'revela': true" if cola is None else f"{cola:.1f} s después de «{S[u]['dice']}»")
     return r
 
 
